@@ -1,0 +1,50 @@
+---
+title: "Arrays, Tuples, and Enums"
+slug: arrays-tuples-and-enums
+phase: 3
+phaseTitle: "TypeScript"
+order: 6
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Use typed arrays and tuple constraints"
+  - "Understand enum trade-offs"
+  - "Model ordered and categorical data safely"
+interactive: dom-viewer
+hints:
+  - "Arrays model homogeneous lists; tuples model fixed positions."
+  - "Use enums sparingly when string unions may be enough."
+challenge: |
+  Create types for:
+  - list of lesson titles
+  - tuple `[phaseNumber, lessonSlug]`
+  - lesson difficulty categories
+solution: |
+  Use `string[]`, `[number, string]`, and either enum or string union for difficulty states.
+nextLesson: unions-and-narrowing
+quiz:
+  - question: "When is a tuple preferable to array?"
+    options: ["Unknown length list", "Fixed-length ordered values", "Any mixed collection", "Only in React"]
+    correct: 1
+    explanation: "Tuples encode position-specific meaning and fixed length."
+---
+
+## Introduction
+
+Different collection types communicate different guarantees.
+
+## Theory
+
+Choose data structures that reflect reality: repeated values vs fixed-structure records.
+
+## Interactive Demo
+
+Swap array and tuple types in one function and see where compiler constraints differ.
+
+## Summary
+
+You can now model list and categorical data with stronger type signals.
+
+## Next Lesson
+
+Continue to `unions-and-narrowing`.

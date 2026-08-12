@@ -1,0 +1,50 @@
+---
+title: "Debugging and Browser DevTools"
+slug: debugging-and-browser-devtools
+phase: 9
+phaseTitle: "Polish & Deployment"
+order: 9
+duration: "22 min"
+difficulty: intermediate
+objectives:
+  - "Use DevTools systematically for production debugging"
+  - "Trace issues across Network, Performance, Console, and Elements"
+  - "Build reproducible debugging workflows"
+interactive: dom-viewer
+hints:
+  - "Debug in order: network, rendering, runtime, storage."
+  - "Record evidence before changing code."
+challenge: |
+  Investigate one bug and provide:
+  - reproducible steps
+  - root cause evidence
+  - minimal fix
+solution: |
+  Follow structured debugging pipeline and validate fix with the same reproduction steps.
+nextLesson: deploying-to-vercel
+quiz:
+  - question: "A strong debugging habit is to:"
+    options: ["Patch first, inspect later", "Collect evidence before fixing", "Ignore reproduction", "Rely on memory only"]
+    correct: 1
+    explanation: "Evidence-based debugging leads to reliable, minimal fixes."
+---
+
+## Introduction
+
+Production debugging quality determines incident recovery speed.
+
+## Theory
+
+Use consistent investigation order and capture evidence to avoid guesswork.
+
+## Interactive Demo
+
+Reproduce one issue and document the exact DevTools traces that explain it.
+
+## Summary
+
+You can now debug frontend issues with a systematic workflow.
+
+## Next Lesson
+
+Continue to `deploying-to-vercel`.

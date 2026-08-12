@@ -1,0 +1,73 @@
+---
+title: "Development Environment"
+slug: development-environment
+phase: 1
+phaseTitle: "Next.js Fundamentals"
+order: 2
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Set up and run a Next.js project confidently"
+  - "Understand key scripts and development workflow"
+  - "Use lint/typecheck/build as quality gates"
+interactive: dom-viewer
+hints:
+  - "Use one package manager consistently."
+  - "Run dev server, then run lint and build before shipping changes."
+challenge: |
+  In this repo:
+  1. Run the development server
+  2. Identify the main scripts in package.json
+  3. Run a production build check
+
+  Write one paragraph explaining your local dev loop.
+solution: |
+  Typical loop:
+  - `npm run dev` for fast feedback
+  - `npm run lint` for static quality checks
+  - `npm run build` to verify production compilation
+
+  This loop catches syntax, typing, and runtime packaging issues early.
+nextLesson: project-structure
+quiz:
+  - question: "Which command is primarily for local iterative development?"
+    options:
+      - "npm run build"
+      - "npm run dev"
+      - "npm run start"
+      - "npm run export"
+    correct: 1
+    explanation: "The dev server provides hot-reload and rapid iteration."
+  - question: "Why run build before finalizing changes?"
+    options:
+      - "To clear browser cache"
+      - "To confirm production compilation succeeds"
+      - "To generate database migrations"
+      - "To format markdown"
+    correct: 1
+    explanation: "Build catches production-time issues not always visible in dev mode."
+---
+
+## Introduction
+
+A stable dev environment is part of engineering productivity. Weak local workflow creates avoidable debugging noise.
+
+## Theory
+
+You need three repeatable loops:
+
+1. **Coding loop**: edit -> save -> inspect in dev server
+2. **Quality loop**: lint/typecheck
+3. **Release loop**: production build validation
+
+## Interactive Demo
+
+Run your local loop once and track timing: dev startup time, lint time, build time.
+
+## Summary
+
+You now have a reliable workflow to develop and verify Next.js changes.
+
+## Next Lesson
+
+Continue to `project-structure`.

@@ -1,0 +1,47 @@
+---
+title: "Keyboard Navigation and Focus Management"
+slug: keyboard-navigation-and-focus-management
+phase: 9
+phaseTitle: "Polish & Deployment"
+order: 2
+duration: "22 min"
+difficulty: intermediate
+objectives:
+  - "Ensure keyboard-only navigation flows"
+  - "Manage focus on dialogs and route transitions"
+  - "Preserve visible focus indicators"
+interactive: dom-viewer
+hints:
+  - "Tab order should match visual and logical order."
+  - "Focus should move intentionally in modal/dialog flows."
+challenge: |
+  Test one complex page with keyboard only and fix at least three focus/navigation issues.
+solution: |
+  Add proper tabindex behavior, focus traps in overlays, and visible focus styles for actionable elements.
+nextLesson: responsive-design-review
+quiz:
+  - question: "A common focus bug in modals is:"
+    options: ["Too much color contrast", "Focus escaping behind dialog", "Too many headings", "Fast animation"]
+    correct: 1
+    explanation: "Dialogs should trap focus until dismissed."
+---
+
+## Introduction
+
+Keyboard flow quality is a key signal of interface maturity.
+
+## Theory
+
+Users must be able to discover, operate, and exit interactive elements without a mouse.
+
+## Interactive Demo
+
+Navigate from navbar to sidebar to modal and back using keyboard only.
+
+## Summary
+
+You can now validate and improve keyboard usability.
+
+## Next Lesson
+
+Continue to `responsive-design-review`.

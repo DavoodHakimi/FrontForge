@@ -1,0 +1,65 @@
+---
+title: "Responsive Design"
+slug: responsive-design
+phase: 2
+phaseTitle: "Tailwind & Layout"
+order: 7
+duration: "22 min"
+difficulty: beginner
+objectives:
+  - "Apply mobile-first breakpoint strategy"
+  - "Adapt layout safely across common viewport widths"
+  - "Prevent horizontal overflow regressions"
+interactive: responsive-viewer
+hints:
+  - "Start with smallest viewport first."
+  - "Add breakpoints only when layout actually needs change."
+challenge: |
+  Make a dashboard section responsive at widths:
+  - 375
+  - 768
+  - 1280
+
+  Verify no clipping and readable hierarchy at each size.
+solution: |
+  Build unprefixed mobile defaults, then layer `sm:`, `md:`, and `lg:` changes progressively.
+  Verify with responsive viewer and fix overflow with container constraints.
+nextLesson: typography
+quiz:
+  - question: "What does mobile-first mean in Tailwind?"
+    options:
+      - "Write desktop classes first"
+      - "Base classes target small screens, breakpoints enhance"
+      - "Only use `lg:` classes"
+      - "Disable desktop styling"
+    correct: 1
+    explanation: "Unprefixed utilities apply first, then breakpoints extend behavior."
+  - question: "A common responsive failure to check first is:"
+    options:
+      - "Extra comments"
+      - "Horizontal overflow"
+      - "Git branch name"
+      - "Metadata title"
+    correct: 1
+    explanation: "Overflow often signals broken constraints or width assumptions."
+---
+
+## Introduction
+
+Responsive quality is baseline product quality. A layout that works on one screen is incomplete.
+
+## Theory
+
+Use progressive enhancement: stable small-screen baseline, then targeted breakpoint refinements.
+
+## Interactive Demo
+
+Use responsive viewer at multiple widths and log where each breakpoint actually improves readability.
+
+## Summary
+
+You can now build mobile-first interfaces that scale safely.
+
+## Next Lesson
+
+Continue to `typography`.

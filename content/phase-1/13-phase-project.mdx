@@ -1,0 +1,100 @@
+---
+title: "Phase 1 Project: Next.js Fundamentals Integration"
+slug: phase-project
+phase: 1
+phaseTitle: "Next.js Fundamentals"
+order: 13
+duration: "35 min"
+difficulty: beginner
+objectives:
+  - "Integrate routing, layouts, components, and metadata in one mini project"
+  - "Apply Server/Client boundaries deliberately"
+  - "Deliver a clean and navigable course section prototype"
+interactive: routing-visualizer
+hints:
+  - "Build structure first: routes and layouts, then component extraction."
+  - "Use `Link` everywhere for internal navigation."
+  - "Keep data loading in Server Components and interaction in Client Components."
+challenge: |
+  Build a mini "Course" flow with these requirements:
+
+  1. Routes
+     - `/course`
+     - `/course/[phaseSlug]`
+     - `/course/[phaseSlug]/[lessonSlug]`
+
+  2. Shared layout
+     - Persistent sidebar/topbar across all `/course/*` routes
+
+  3. Components
+     - Reusable lesson card
+     - Reusable phase header
+
+  4. Navigation
+     - Link from course list -> phase -> lesson
+     - Active state for current route in sidebar
+
+  5. Metadata
+     - Route-level title/description for at least two pages
+
+  Deliverable:
+  - One short architecture note explaining Server vs Client boundaries.
+solution: |
+  Reference architecture:
+
+  - Routing: App Router directories with dynamic segments
+  - Layout: shared `/course` layout for persistent shell
+  - Components: extracted card/header primitives
+  - Navigation: `Link` + pathname-based active state in Client sidebar
+  - Metadata: route exports for page title/description
+
+  Boundary rule used:
+  - Server Components for content lookup and structure
+  - Client Components for route-aware UI state and interactions
+
+  If this works end-to-end, you have completed Phase 1 outcomes.
+nextLesson: layout-and-styling-index
+quiz:
+  - question: "What is the strongest indicator this phase project is architecturally sound?"
+    options:
+      - "Single very large component"
+      - "Clear route structure + shared layout + reusable components"
+      - "No metadata at all"
+      - "Only static HTML files"
+    correct: 1
+    explanation: "Phase goals are integration of structure, reuse, navigation, and boundaries."
+  - question: "Which boundary choice is generally best here?"
+    options:
+      - "Everything client-side"
+      - "Everything server-side"
+      - "Server for data/structure, client for interaction"
+      - "No components"
+    correct: 2
+    explanation: "This keeps architecture scalable and bundle size controlled."
+---
+
+## Introduction
+
+This is the integration checkpoint for Phase 1. The focus is coherent architecture, not isolated snippets.
+
+## Theory
+
+A strong Phase 1 solution demonstrates:
+
+- predictable App Router structure
+- nested layout usage
+- reusable component extraction
+- correct navigation behavior
+- clean Server/Client boundaries
+
+## Interactive Demo
+
+Use routing visualizer to trace one complete navigation path from `/course` to a lesson page and back.
+
+## Summary
+
+You now have working Next.js fundamentals and are ready to focus on layout and styling systems.
+
+## Next Lesson
+
+Phase 1 is complete. Continue to `tailwind-utility-first` in Phase 2.

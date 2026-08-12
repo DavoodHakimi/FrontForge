@@ -1,0 +1,47 @@
+---
+title: "Context API"
+slug: context-api
+phase: 7
+phaseTitle: "Advanced React"
+order: 4
+duration: "22 min"
+difficulty: intermediate
+objectives:
+  - "Use context for shared cross-tree state"
+  - "Avoid prop drilling in appropriate cases"
+  - "Limit context scope to prevent broad re-renders"
+interactive: react-render
+hints:
+  - "Context is for shared concerns, not all state."
+  - "Split contexts by domain when updates differ."
+challenge: |
+  Build a small `ProgressContext` and consume it in sidebar and lesson header.
+solution: |
+  Wrap relevant tree with provider and expose a focused value contract. Keep provider scope narrow.
+nextLesson: component-composition-patterns
+quiz:
+  - question: "A common context anti-pattern is:"
+    options: ["Narrow provider scope", "Putting unrelated frequently changing state in one giant context", "Using hooks with context", "Typed context values"]
+    correct: 1
+    explanation: "Overloaded context causes broad updates and reduced maintainability."
+---
+
+## Introduction
+
+Context solves some data sharing problems, but it should be applied carefully.
+
+## Theory
+
+Use it for truly shared concerns like theme, auth-like state, or app-wide progress metadata.
+
+## Interactive Demo
+
+Add one context provider and inspect which consumers re-render on updates.
+
+## Summary
+
+You can now use Context API with better scope and performance awareness.
+
+## Next Lesson
+
+Continue to `component-composition-patterns`.

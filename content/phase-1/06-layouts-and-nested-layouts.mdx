@@ -1,0 +1,69 @@
+---
+title: "Layouts and Nested Layouts"
+slug: layouts-and-nested-layouts
+phase: 1
+phaseTitle: "Next.js Fundamentals"
+order: 6
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Use root and nested layouts intentionally"
+  - "Understand layout persistence between route transitions"
+  - "Place shell UI in the correct layer"
+interactive: routing-visualizer
+hints:
+  - "Layouts persist while child pages swap."
+  - "Put navbar/sidebar in shared layout, not every page."
+challenge: |
+  Draw the layout tree for a lesson route.
+  Then identify what re-renders when moving from lesson A to lesson B in the same segment.
+solution: |
+  Root and shared group layouts stay mounted.
+  The leaf page segment changes between lessons.
+
+  This gives better UX continuity and avoids repeated shell re-renders.
+nextLesson: navigation-and-links
+quiz:
+  - question: "What persists between sibling page navigations under the same layout?"
+    options:
+      - "Nothing"
+      - "Only page component"
+      - "Shared layout component"
+      - "Build output only"
+    correct: 2
+    explanation: "Layouts are designed to persist while child content updates."
+  - question: "Where should global shell UI usually live?"
+    options:
+      - "Every page.tsx"
+      - "Shared layout.tsx"
+      - "public folder"
+      - "next.config.ts"
+    correct: 1
+    explanation: "Shared shell belongs in layout files for consistency and reuse."
+---
+
+## Introduction
+
+Nested layouts are a major productivity feature in App Router. They remove duplicate shell code and improve navigation continuity.
+
+## Theory
+
+Think of layouts as persistent frames and pages as replaceable content slots.
+
+Recommended placement:
+
+- root layout: global providers/theme/fonts
+- group layout: app shell (sidebar/navbar)
+- leaf page: route-specific content
+
+## Interactive Demo
+
+Navigate between two lesson routes and watch which components remain visible vs replaced.
+
+## Summary
+
+You now understand nested layout composition and persistence behavior.
+
+## Next Lesson
+
+Continue to `navigation-and-links`.

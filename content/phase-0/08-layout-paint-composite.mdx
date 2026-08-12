@@ -1,0 +1,76 @@
+---
+title: "Layout, Paint, Composite"
+slug: layout-paint-composite
+phase: 0
+phaseTitle: "Browser Fundamentals"
+order: 8
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Differentiate layout, paint, and composite work"
+  - "Classify CSS changes by cost profile"
+  - "Choose animation properties with performance awareness"
+interactive: box-model
+hints:
+  - "Layout changes geometry; paint fills pixels; composite assembles layers."
+  - "`transform` and `opacity` are often cheaper to animate."
+challenge: |
+  Classify each property change as mainly layout, paint, or composite:
+  - width
+  - background-color
+  - transform: translateX(...)
+  - opacity
+
+  Then suggest which two are best for smooth animation.
+solution: |
+  - width -> layout (often triggers downstream work)
+  - background-color -> paint
+  - transform -> composite-friendly
+  - opacity -> composite-friendly
+
+  Best animation candidates: transform and opacity.
+nextLesson: dom
+quiz:
+  - question: "Which change most commonly triggers layout recalculation?"
+    options:
+      - "opacity"
+      - "transform"
+      - "width"
+      - "color"
+    correct: 2
+    explanation: "Geometry-affecting properties trigger layout work."
+  - question: "Why prefer transform/opacity for motion?"
+    options:
+      - "They always skip GPU"
+      - "They often avoid expensive layout work"
+      - "They disable painting"
+      - "They remove DOM nodes"
+    correct: 1
+    explanation: "These properties are commonly composited more efficiently."
+---
+
+## Introduction
+
+Performance tuning starts with understanding which rendering stage your changes impact.
+
+## Theory
+
+Cost model:
+
+- layout: most expensive when large subtree affected
+- paint: medium
+- composite: usually cheapest
+
+Use this model when choosing styles for interaction and animation.
+
+## Interactive Demo
+
+Animate width vs transform and compare smoothness in performance traces.
+
+## Summary
+
+You can now map style changes to rendering cost tiers.
+
+## Next Lesson
+
+Continue to `dom`.

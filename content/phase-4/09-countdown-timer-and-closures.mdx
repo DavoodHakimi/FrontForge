@@ -1,0 +1,48 @@
+---
+title: "Countdown Timer and Closures"
+slug: countdown-timer-and-closures
+phase: 4
+phaseTitle: "JavaScript by Features"
+order: 9
+duration: "22 min"
+difficulty: intermediate
+objectives:
+  - "Build a countdown timer"
+  - "Understand closure behavior in timer callbacks"
+  - "Avoid stale state bugs"
+interactive: event-loop
+hints:
+  - "Always clear intervals on cleanup."
+  - "Closures capture values at specific times; be intentional."
+challenge: |
+  Build a 60-second countdown with start, pause, and reset controls.
+  Ensure no duplicate intervals are created.
+solution: |
+  Use interval lifecycle management and current-state-safe updates to avoid stale closure issues.
+nextLesson: async-javascript-and-fetch
+quiz:
+  - question: "Common timer bug in UI code is:"
+    options: ["Too many comments", "Uncleared intervals and stale closures", "Wrong font", "Missing DNS"]
+    correct: 1
+    explanation: "Timer lifecycle and captured values are common sources of bugs."
+---
+
+## Introduction
+
+Timers reveal important JavaScript runtime and closure behavior.
+
+## Theory
+
+Manage interval setup/cleanup carefully and use state-safe update patterns.
+
+## Interactive Demo
+
+Start/pause/reset repeatedly and verify no multiple ticking loops occur.
+
+## Summary
+
+You can now implement timer features without closure-related regressions.
+
+## Next Lesson
+
+Continue to `async-javascript-and-fetch`.

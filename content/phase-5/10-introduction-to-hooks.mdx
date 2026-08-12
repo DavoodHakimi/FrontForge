@@ -1,0 +1,47 @@
+---
+title: "Introduction to Hooks"
+slug: introduction-to-hooks
+phase: 5
+phaseTitle: "React"
+order: 10
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Understand why hooks exist"
+  - "Use basic hooks for state and lifecycle needs"
+  - "Follow hook usage rules"
+interactive: react-render
+hints:
+  - "Hooks let function components use stateful logic."
+  - "Call hooks at top level, not conditionally."
+challenge: |
+  Refactor a component to use `useState` and one additional hook-based behavior.
+solution: |
+  Move stateful logic into hooks while keeping calls at top-level component scope.
+nextLesson: useeffect-and-side-effects
+quiz:
+  - question: "One core hook rule is:"
+    options: ["Call hooks in loops", "Call hooks conditionally", "Call hooks at top level", "Call hooks in plain utilities"]
+    correct: 2
+    explanation: "Consistent call order is required for hook state mapping."
+---
+
+## Introduction
+
+Hooks are React's model for reusable stateful logic in function components.
+
+## Theory
+
+They replace many class-era patterns with composable function-based APIs.
+
+## Interactive Demo
+
+Add one hook and inspect how render output changes after state updates.
+
+## Summary
+
+You now understand hook fundamentals and usage constraints.
+
+## Next Lesson
+
+Continue to `useeffect-and-side-effects`.

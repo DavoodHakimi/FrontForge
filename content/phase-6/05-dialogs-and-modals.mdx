@@ -1,0 +1,47 @@
+---
+title: "Dialogs and Modals"
+slug: dialogs-and-modals
+phase: 6
+phaseTitle: "Real Components"
+order: 5
+duration: "22 min"
+difficulty: intermediate
+objectives:
+  - "Implement modal open/close flows"
+  - "Handle focus and escape-key behavior"
+  - "Use dialogs for critical decisions"
+interactive: react-render
+hints:
+  - "Dialog state should be explicit and controlled."
+  - "Accessibility requires keyboard and focus handling."
+challenge: |
+  Build a confirm dialog for resetting progress with cancel/confirm actions and keyboard close support.
+solution: |
+  Use controlled open state, clear action callbacks, and proper focus return on close.
+nextLesson: tabs-and-accordions
+quiz:
+  - question: "A dialog should generally be used for:"
+    options: ["Any minor tooltip", "Important actions requiring attention", "Background loading", "Static text blocks"]
+    correct: 1
+    explanation: "Dialogs are best for high-importance decisions and focused interaction."
+---
+
+## Introduction
+
+Dialogs are high-stakes UI elements and must be predictable and accessible.
+
+## Theory
+
+Model modal lifecycle carefully: open, interact, confirm/cancel, close, and focus return.
+
+## Interactive Demo
+
+Test open/close via mouse and keyboard and verify focus behavior.
+
+## Summary
+
+You can now build safe, accessible modal interactions.
+
+## Next Lesson
+
+Continue to `tabs-and-accordions`.

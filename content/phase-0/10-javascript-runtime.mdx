@@ -1,0 +1,74 @@
+---
+title: "JavaScript Runtime"
+slug: javascript-runtime
+phase: 0
+phaseTitle: "Browser Fundamentals"
+order: 10
+duration: "18 min"
+difficulty: beginner
+objectives:
+  - "Understand call stack, heap, and Web APIs"
+  - "Differentiate execution context from browser APIs"
+  - "Prepare for event loop scheduling model"
+interactive: event-loop
+hints:
+  - "JavaScript language runtime is single-threaded on main thread by default."
+  - "Web APIs (timers, events, fetch) are provided by the browser environment."
+challenge: |
+  Explain where each item belongs:
+  - function call execution
+  - object allocation
+  - setTimeout timer waiting
+  - click event handling registration
+
+  Use terms: call stack, heap, Web APIs.
+solution: |
+  - function call execution -> call stack
+  - object allocation -> heap
+  - setTimeout waiting -> Web APIs
+  - event registration/dispatch -> Web APIs + event loop integration
+
+  Runtime understanding prevents confusion about what JS engine vs browser handles.
+nextLesson: event-loop
+quiz:
+  - question: "Where do synchronous function calls execute?"
+    options:
+      - "Heap"
+      - "Call stack"
+      - "DNS resolver"
+      - "CSSOM"
+    correct: 1
+    explanation: "Synchronous execution frames are pushed to the call stack."
+  - question: "Which environment feature handles timers like setTimeout waiting?"
+    options:
+      - "DOM parser"
+      - "Web APIs"
+      - "Render tree"
+      - "JS heap"
+    correct: 1
+    explanation: "Timers are managed by browser-provided APIs."
+---
+
+## Introduction
+
+Runtime model clarity is required to reason about asynchronous behavior correctly.
+
+## Theory
+
+You can model browser JavaScript as:
+
+- JS engine (call stack + heap)
+- browser APIs (timers/events/network)
+- scheduling loop that coordinates callbacks
+
+## Interactive Demo
+
+Queue a timer and a Promise callback, then inspect output order and map each step to runtime components.
+
+## Summary
+
+You now understand the execution environment foundations for async JavaScript.
+
+## Next Lesson
+
+Continue to `event-loop`.

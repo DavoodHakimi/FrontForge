@@ -1,0 +1,75 @@
+---
+title: "Event Loop"
+slug: event-loop
+phase: 0
+phaseTitle: "Browser Fundamentals"
+order: 11
+duration: "22 min"
+difficulty: beginner
+objectives:
+  - "Predict sync vs async execution order"
+  - "Differentiate microtasks and macrotasks"
+  - "Debug callback ordering issues confidently"
+interactive: event-loop
+hints:
+  - "Execution order baseline: sync -> microtasks -> macrotasks."
+  - "Promises schedule microtasks; setTimeout schedules macrotasks."
+challenge: |
+  Predict output before running:
+  console.log('1');
+  setTimeout(() => console.log('2'), 0);
+  Promise.resolve().then(() => console.log('3'));
+  console.log('4');
+
+  Then add another Promise inside the first Promise callback and re-evaluate.
+solution: |
+  First output: 1, 4, 3, 2.
+
+  With nested Promise microtasks, microtask queue drains fully before the next macrotask.
+  Insight: microtask starvation can delay timer callbacks.
+nextLesson: browser-storage
+quiz:
+  - question: "Which queue has higher priority after sync code finishes?"
+    options:
+      - "Macrotask queue"
+      - "Microtask queue"
+      - "Render queue only"
+      - "DNS queue"
+    correct: 1
+    explanation: "Microtasks are drained before the next macrotask begins."
+  - question: "Which API commonly schedules macrotasks?"
+    options:
+      - "Promise.then"
+      - "queueMicrotask"
+      - "setTimeout"
+      - "MutationObserver"
+    correct: 2
+    explanation: "`setTimeout` callbacks are queued as macrotasks."
+---
+
+## Introduction
+
+Event loop reasoning is the key to understanding async behavior in browser apps.
+
+## Theory
+
+Order model:
+
+1. execute sync stack
+2. drain microtasks
+3. run one macrotask
+4. repeat
+
+This explains why Promise callbacks often run before zero-delay timers.
+
+## Interactive Demo
+
+Use the event loop visualizer and test multiple snippets until you can predict output without running code.
+
+## Summary
+
+You can now reason about callback timing deterministically.
+
+## Next Lesson
+
+Continue to `browser-storage`.

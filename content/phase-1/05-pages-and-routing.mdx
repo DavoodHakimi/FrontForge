@@ -1,0 +1,69 @@
+---
+title: "Pages and Routing"
+slug: pages-and-routing
+phase: 1
+phaseTitle: "Next.js Fundamentals"
+order: 5
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Create static and dynamic pages"
+  - "Understand route params and not-found handling"
+  - "Connect route params to content lookups"
+interactive: routing-visualizer
+hints:
+  - "Dynamic segments are passed through `params`."
+  - "Handle invalid params explicitly with notFound()."
+challenge: |
+  Add a dynamic page segment `[topic]` under a test route and render the param.
+  Then handle invalid topic values with a fallback or not-found behavior.
+solution: |
+  Dynamic page receives params and renders by slug.
+  If content lookup fails, call `notFound()` to return a clean 404.
+
+  This keeps route behavior predictable and debuggable.
+nextLesson: layouts-and-nested-layouts
+quiz:
+  - question: "Where do dynamic route values come from in a page component?"
+    options:
+      - "window.location only"
+      - "params argument"
+      - "process.env"
+      - "cookies by default"
+    correct: 1
+    explanation: "App Router provides dynamic segment values through `params`."
+  - question: "What should happen when a requested lesson slug does not exist?"
+    options:
+      - "Render empty page"
+      - "Redirect to homepage always"
+      - "Return notFound()"
+      - "Throw without handling"
+    correct: 2
+    explanation: "Explicit not-found handling is cleaner and expected."
+---
+
+## Introduction
+
+Pages are where route structure meets user-visible UI. Strong routing depends on strict param handling.
+
+## Theory
+
+Routing essentials:
+
+- static routes for fixed pages
+- dynamic routes for content-driven pages
+- `notFound()` for invalid combinations
+
+This resembles backend path param routing with explicit guard clauses.
+
+## Interactive Demo
+
+Create one static and one dynamic test page, then deliberately hit invalid URLs to inspect behavior.
+
+## Summary
+
+You can now build predictable route pages and handle invalid paths safely.
+
+## Next Lesson
+
+Continue to `layouts-and-nested-layouts`.

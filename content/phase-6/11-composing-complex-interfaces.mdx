@@ -1,0 +1,49 @@
+---
+title: "Composing Complex Interfaces"
+slug: composing-complex-interfaces
+phase: 6
+phaseTitle: "Real Components"
+order: 11
+duration: "24 min"
+difficulty: intermediate
+objectives:
+  - "Compose multiple components into cohesive pages"
+  - "Manage cross-component state boundaries"
+  - "Keep complexity maintainable"
+interactive: react-render
+hints:
+  - "Use section-level composition before deep nesting."
+  - "Lift state only when sharing is required."
+challenge: |
+  Compose a page with sidebar, navbar, content tabs, and toast feedback.
+  Document where shared state lives.
+solution: |
+  Use a page-level orchestrator component with clear prop boundaries into child sections.
+  Keep local UI state local where possible.
+nextLesson: component-organization-best-practices
+quiz:
+  - question: "For complex pages, a strong pattern is:"
+    options: ["Single giant component", "Section composition with clear boundaries", "Global state for everything", "No props"]
+    correct: 1
+    explanation: "Composed sections reduce cognitive load and improve maintainability."
+---
+
+## Introduction
+
+Real screens combine many components and interaction states.
+
+## Theory
+
+Composition quality depends on boundaries, state ownership, and predictable data flow.
+
+## Interactive Demo
+
+Assemble a multi-section page and trace how data flows between components.
+
+## Summary
+
+You can now architect complex interfaces from reusable building blocks.
+
+## Next Lesson
+
+Continue to `component-organization-best-practices`.

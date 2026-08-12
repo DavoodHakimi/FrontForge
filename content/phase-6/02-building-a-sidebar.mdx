@@ -1,0 +1,52 @@
+---
+title: "Building a Sidebar"
+slug: building-a-sidebar
+phase: 6
+phaseTitle: "Real Components"
+order: 2
+duration: "22 min"
+difficulty: intermediate
+objectives:
+  - "Build a responsive sidebar with active state"
+  - "Support collapsed/expanded behavior"
+  - "Structure navigation groups clearly"
+interactive: flexbox-playground
+hints:
+  - "Treat sidebar as layout + navigation + interaction states."
+  - "Use stable route IDs for active highlighting."
+challenge: |
+  Build a sidebar with:
+  - logo/header
+  - nav groups
+  - active route highlight
+  - collapse toggle for smaller widths
+solution: |
+  Compose sidebar sections and derive active state from current route.
+  Keep collapse logic isolated in a small client interaction layer.
+nextLesson: building-a-navbar
+quiz:
+  - question: "Which state is core for an interactive sidebar?"
+    options: ["Database connection", "Active route and collapsed state", "Metadata tags", "DNS cache"]
+    correct: 1
+    explanation: "These states drive navigation clarity and responsive behavior."
+---
+
+## Introduction
+
+A sidebar is a high-impact structural component in app-like interfaces.
+
+## Theory
+
+Design for information hierarchy, not just visual blocks.
+
+## Interactive Demo
+
+Use flexbox playground to test section alignment and collapsed variants.
+
+## Summary
+
+You can now implement a robust sidebar component.
+
+## Next Lesson
+
+Continue to `building-a-navbar`.

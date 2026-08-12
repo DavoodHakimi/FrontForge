@@ -1,0 +1,47 @@
+---
+title: "Async JavaScript and Fetch"
+slug: async-javascript-and-fetch
+phase: 4
+phaseTitle: "JavaScript by Features"
+order: 10
+duration: "22 min"
+difficulty: intermediate
+objectives:
+  - "Use async/await with fetch"
+  - "Handle loading and success states"
+  - "Validate and transform fetched data"
+interactive: event-loop
+hints:
+  - "Always model loading, success, and error states."
+  - "Guard against unexpected response shapes."
+challenge: |
+  Fetch lesson metadata from a JSON endpoint and render a list with loading and error states.
+solution: |
+  Use async function with try/catch, set loading before request, validate response, then render data or error.
+nextLesson: error-handling-and-debugging
+quiz:
+  - question: "Why use async state triplet (loading/success/error)?"
+    options: ["For extra complexity", "To represent request lifecycle clearly", "To avoid fetch", "To replace TypeScript"]
+    correct: 1
+    explanation: "Explicit async states produce predictable UI behavior."
+---
+
+## Introduction
+
+Most frontend apps depend on async data. Reliable fetch logic is essential.
+
+## Theory
+
+Treat network calls as state machines, not one-step operations.
+
+## Interactive Demo
+
+Simulate failed requests and verify fallback UI and recovery behavior.
+
+## Summary
+
+You can now implement robust async fetch flows.
+
+## Next Lesson
+
+Continue to `error-handling-and-debugging`.

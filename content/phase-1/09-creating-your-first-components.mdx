@@ -1,0 +1,66 @@
+---
+title: "Creating Your First Components"
+slug: creating-your-first-components
+phase: 1
+phaseTitle: "Next.js Fundamentals"
+order: 9
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Create reusable presentational components"
+  - "Pass props with clear component contracts"
+  - "Avoid duplication by extraction"
+interactive: react-render
+hints:
+  - "Extract repeated UI into a named component with explicit props."
+  - "Prefer small focused components over large generic ones."
+challenge: |
+  Create a `LessonCard` component that accepts title, duration, difficulty, and href.
+  Use it to render at least three cards in a list.
+solution: |
+  Define a typed component interface and map lesson data into repeated `LessonCard` instances.
+  Keep component responsibility narrow: display and click target only.
+nextLesson: component-composition
+quiz:
+  - question: "What is the best reason to extract a component?"
+    options:
+      - "To increase file count"
+      - "To reduce duplication and clarify responsibility"
+      - "To avoid using props"
+      - "To bypass routing"
+    correct: 1
+    explanation: "Extraction should improve reuse and readability."
+  - question: "Which pattern improves component reliability?"
+    options:
+      - "Implicit props"
+      - "Typed explicit props"
+      - "Global mutable variables"
+      - "Anonymous exports only"
+    correct: 1
+    explanation: "Explicit contracts reduce misuse and improve maintainability."
+---
+
+## Introduction
+
+Components are your primary UI unit. Good component boundaries reduce maintenance cost quickly.
+
+## Theory
+
+Component creation checklist:
+
+1. clear name by responsibility
+2. explicit props
+3. minimal internal logic
+4. reusable output shape
+
+## Interactive Demo
+
+Build one card manually, then extract it and render from mapped data.
+
+## Summary
+
+You can now build reusable UI primitives with clean props.
+
+## Next Lesson
+
+Continue to `component-composition`.

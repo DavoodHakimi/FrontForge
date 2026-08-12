@@ -1,0 +1,75 @@
+---
+title: "Why Next.js"
+slug: why-nextjs
+phase: 1
+phaseTitle: "Next.js Fundamentals"
+order: 1
+duration: "15 min"
+difficulty: beginner
+objectives:
+  - "Understand problems Next.js solves over plain React"
+  - "Learn App Router-first mental model"
+  - "Identify when Next.js is a good fit"
+interactive: routing-visualizer
+hints:
+  - "Think in trade-offs: conventions for speed and consistency."
+  - "Next.js combines routing, rendering, bundling, and optimization."
+challenge: |
+  Compare two setups:
+  1. React + custom routing + custom SSR strategy
+  2. Next.js App Router project
+
+  List three engineering advantages of Next.js for this course project.
+solution: |
+  Example advantages:
+  1. File-system routing with nested layouts out of the box
+  2. Server Components and static generation built-in
+  3. Integrated asset optimization and metadata handling
+
+  For FrontForge this means faster development and fewer custom infrastructure decisions.
+nextLesson: development-environment
+quiz:
+  - question: "Which is a core benefit of Next.js in this course?"
+    options:
+      - "No need to write components"
+      - "Built-in routing and rendering model"
+      - "Removes need for TypeScript"
+      - "Replaces CSS with JavaScript"
+    correct: 1
+    explanation: "Next.js provides conventions for routing and rendering that reduce setup burden."
+  - question: "What is a key App Router idea?"
+    options:
+      - "Routes are registered in one config file"
+      - "Folder structure defines routes"
+      - "Only dynamic routes are supported"
+      - "Layouts are not supported"
+    correct: 1
+    explanation: "App Router uses filesystem conventions for routing and composition."
+---
+
+## Introduction
+
+Next.js is used here because it lets you focus on frontend architecture and product quality, not boilerplate setup.
+
+## Theory
+
+Plain React gives UI primitives. Next.js adds a full application runtime with opinions:
+
+- App Router conventions
+- Server and Client component model
+- Static generation and metadata support
+- Integrated build/deploy ergonomics
+
+For backend engineers, this is similar to choosing a batteries-included framework when shipping fast matters.
+
+## Interactive Demo
+
+Use the routing visualizer to compare "manual route table" thinking vs "folder is route" thinking.
+
+## Summary
+
+You now know why Next.js is the platform for this course.
+
+## Next Lesson
+
+Continue to `development-environment`.

@@ -1,0 +1,47 @@
+---
+title: "Functions and Objects"
+slug: functions-and-objects
+phase: 3
+phaseTitle: "TypeScript"
+order: 5
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Type function params and return values"
+  - "Use object parameter typing patterns"
+  - "Prevent contract drift in utility functions"
+interactive: dom-viewer
+hints:
+  - "Annotate return types on shared/exported functions."
+  - "Use named object types for multi-field params."
+challenge: |
+  Type a `calculateProgress` function that takes lesson stats object and returns a percentage number.
+solution: |
+  Define a typed parameter object and explicit numeric return type for predictable API behavior.
+nextLesson: arrays-tuples-and-enums
+quiz:
+  - question: "Why annotate return types on exported utilities?"
+    options: ["To reduce readability", "To lock public contracts", "To disable inference", "To avoid functions"]
+    correct: 1
+    explanation: "Explicit return contracts prevent unintended API changes."
+---
+
+## Introduction
+
+Function and object typing is where TypeScript starts paying off in day-to-day code.
+
+## Theory
+
+Type the shape of inputs and outputs clearly, especially for shared utilities.
+
+## Interactive Demo
+
+Change a function return shape and observe compiler feedback in call sites.
+
+## Summary
+
+You can now write safer typed functions and object contracts.
+
+## Next Lesson
+
+Continue to `arrays-tuples-and-enums`.

@@ -1,0 +1,63 @@
+---
+title: "Introduction to Tailwind"
+slug: introduction-to-tailwind
+phase: 2
+phaseTitle: "Tailwind & Layout"
+order: 1
+duration: "18 min"
+difficulty: beginner
+objectives:
+  - "Understand utility-first styling"
+  - "Compose styles directly in markup"
+  - "Use spacing, color, and state utilities"
+interactive: box-model
+hints:
+  - "Start with structure classes, then visual classes."
+  - "Use semantic design tokens when available."
+challenge: |
+  Build a simple card using only Tailwind classes:
+  - title, description, two actions
+  - hover and focus states
+  - no custom CSS file
+solution: |
+  Compose utility classes for spacing, typography, border, background, and state.
+  Keep classes grouped by purpose to improve readability.
+nextLesson: box-model
+quiz:
+  - question: "What is the core Tailwind approach?"
+    options:
+      - "Write all styles in one global CSS file"
+      - "Compose many small utility classes"
+      - "Avoid responsive design"
+      - "Disable component reuse"
+    correct: 1
+    explanation: "Tailwind uses composable utility classes as its core model."
+  - question: "Which is a good class grouping order?"
+    options:
+      - "Random order"
+      - "Layout, spacing, typography, color, state"
+      - "Only hover classes"
+      - "Only text classes"
+    correct: 1
+    explanation: "Grouping by intent keeps long class strings maintainable."
+---
+
+## Introduction
+
+Tailwind gives you a constrained styling vocabulary that encourages consistency and speed.
+
+## Theory
+
+Utility-first means each class does one thing, and composition creates full UI blocks.
+
+## Interactive Demo
+
+Use box-model widget to connect `p-*`, `m-*`, and `border-*` classes to rendered geometry.
+
+## Summary
+
+You can now write basic UI styling directly with Tailwind utilities.
+
+## Next Lesson
+
+Continue to `box-model`.

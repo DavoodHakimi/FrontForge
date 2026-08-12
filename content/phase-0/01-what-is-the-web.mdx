@@ -1,0 +1,73 @@
+---
+title: "What Is the Web"
+slug: what-is-the-web
+phase: 0
+phaseTitle: "Browser Fundamentals"
+order: 1
+duration: "15 min"
+difficulty: beginner
+objectives:
+  - "Differentiate internet, web, browser, and server"
+  - "Understand URLs as resource identifiers"
+  - "Build a request-flow mental model"
+interactive: dom-viewer
+hints:
+  - "Internet is infrastructure, web is an application layer on top."
+  - "A URL points to a resource, not just a webpage."
+challenge: |
+  Explain this flow in your own words:
+  Browser -> DNS -> Server -> Response -> Browser Render
+
+  Then identify where each piece lives: client, network, or server.
+solution: |
+  - Browser: client runtime
+  - DNS: network lookup layer
+  - Server: origin service
+  - Response: HTTP payload (HTML/CSS/JS/etc.)
+  - Render: browser pipeline
+
+  Key takeaway: the web is a distributed system, not a single app process.
+nextLesson: how-http-works
+quiz:
+  - question: "What best describes the relationship between internet and web?"
+    options:
+      - "They are exactly the same"
+      - "The web is one application layer running on the internet"
+      - "The internet runs inside browsers"
+      - "The web replaces DNS"
+    correct: 1
+    explanation: "The internet is network infrastructure; the web is a service model on top."
+  - question: "What does a URL primarily identify?"
+    options:
+      - "A database row"
+      - "A resource location"
+      - "A JavaScript variable"
+      - "A TCP socket only"
+    correct: 1
+    explanation: "URLs identify resources that clients request."
+---
+
+## Introduction
+
+Before HTTP details, you need precise terminology. Clear terms make debugging and architecture decisions easier.
+
+## Theory
+
+Core terms:
+
+- internet: global packet network
+- web: hypermedia system over HTTP
+- browser: client runtime and renderer
+- server: origin providing resources
+
+## Interactive Demo
+
+Visit any site, inspect the URL, and list what resources the first page load requests besides HTML.
+
+## Summary
+
+You now have a systems-level definition of how the web is structured.
+
+## Next Lesson
+
+Continue to `how-http-works`.

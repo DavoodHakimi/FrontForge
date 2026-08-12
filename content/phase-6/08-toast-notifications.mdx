@@ -1,0 +1,47 @@
+---
+title: "Toast Notifications"
+slug: toast-notifications
+phase: 6
+phaseTitle: "Real Components"
+order: 8
+duration: "18 min"
+difficulty: intermediate
+objectives:
+  - "Show transient success/error feedback"
+  - "Queue and dismiss notifications"
+  - "Avoid interruptive UX for minor messages"
+interactive: react-render
+hints:
+  - "Use toasts for lightweight feedback, not critical decisions."
+  - "Auto-dismiss should still allow manual close."
+challenge: |
+  Add toasts for save success and save failure actions with distinct styling and timing.
+solution: |
+  Implement toast variants and lifecycle handling with queue-safe rendering.
+nextLesson: markdown-and-code-viewer
+quiz:
+  - question: "Toasts are best for:"
+    options: ["Blocking confirmations", "Transient non-blocking feedback", "Full-page errors only", "Navigation menus"]
+    correct: 1
+    explanation: "Toasts provide lightweight status feedback without blocking flow."
+---
+
+## Introduction
+
+Good feedback loops improve confidence in user actions.
+
+## Theory
+
+Toasts should be informative, brief, and non-disruptive.
+
+## Interactive Demo
+
+Trigger multiple toasts quickly and verify stacking and dismissal behavior.
+
+## Summary
+
+You can now implement robust toast feedback patterns.
+
+## Next Lesson
+
+Continue to `markdown-and-code-viewer`.

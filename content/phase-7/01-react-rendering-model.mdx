@@ -1,0 +1,47 @@
+---
+title: "React Rendering Model"
+slug: react-rendering-model
+phase: 7
+phaseTitle: "Advanced React"
+order: 1
+duration: "20 min"
+difficulty: intermediate
+objectives:
+  - "Understand render and commit at a high level"
+  - "Know what triggers re-renders"
+  - "Build intuition before performance tuning"
+interactive: react-render
+hints:
+  - "Render is calculation; commit updates the DOM."
+  - "Parent updates can re-render children."
+challenge: |
+  Explain why a child can re-render even when its visual output appears unchanged.
+solution: |
+  Parent re-renders propagate by default. React may still compute child output unless memoization boundaries prevent it.
+nextLesson: where-state-should-live
+quiz:
+  - question: "Which statement is most accurate?"
+    options: ["Render directly mutates DOM", "Commit applies DOM updates after render work", "Children never re-render", "State changes skip render"]
+    correct: 1
+    explanation: "Render computes next UI; commit applies actual DOM mutations."
+---
+
+## Introduction
+
+Performance work starts with knowing how React updates UI internally.
+
+## Theory
+
+React evaluates component trees, compares results, then commits minimal UI changes.
+
+## Interactive Demo
+
+Trigger parent state updates and observe render counts in child components.
+
+## Summary
+
+You now understand the basic rendering model needed for advanced optimization.
+
+## Next Lesson
+
+Continue to `where-state-should-live`.

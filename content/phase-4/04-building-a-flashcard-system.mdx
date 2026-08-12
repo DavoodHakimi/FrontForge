@@ -1,0 +1,50 @@
+---
+title: "Building a Flashcard System"
+slug: building-a-flashcard-system
+phase: 4
+phaseTitle: "JavaScript by Features"
+order: 4
+duration: "25 min"
+difficulty: intermediate
+objectives:
+  - "Model card state and flip behavior"
+  - "Implement next/previous navigation"
+  - "Track progress across a card set"
+interactive: react-render
+hints:
+  - "Keep index and flip state explicit."
+  - "Guard bounds for previous/next navigation."
+challenge: |
+  Build flashcards with:
+  - front/back flip
+  - next/previous controls
+  - progress indicator (current/total)
+solution: |
+  Use index state and boolean flip state. Update index safely with bounds checks and reset flip when card changes.
+nextLesson: theme-switcher-and-events
+quiz:
+  - question: "Which state pair is central for flashcard behavior?"
+    options: ["color and font", "index and isFlipped", "dns and http", "theme and storage"]
+    correct: 1
+    explanation: "Card position and face state drive core interaction."
+---
+
+## Introduction
+
+Flashcards combine state, events, and conditional rendering in one useful feature.
+
+## Theory
+
+Model UI as small explicit states and controlled transitions.
+
+## Interactive Demo
+
+Navigate rapidly across cards and confirm state remains consistent.
+
+## Summary
+
+You can now build a multi-step interactive widget with reliable state flow.
+
+## Next Lesson
+
+Continue to `theme-switcher-and-events`.

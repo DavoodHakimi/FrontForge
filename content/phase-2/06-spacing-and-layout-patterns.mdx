@@ -1,0 +1,63 @@
+---
+title: "Spacing and Layout Patterns"
+slug: spacing-and-layout-patterns
+phase: 2
+phaseTitle: "Tailwind & Layout"
+order: 6
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Apply consistent spacing rhythm"
+  - "Use common page and section layout patterns"
+  - "Avoid arbitrary spacing values"
+interactive: box-model
+hints:
+  - "Use a small spacing scale repeatedly."
+  - "Let parent containers define rhythm with gap and padding."
+challenge: |
+  Refactor one page section to use a consistent spacing system.
+  Constraints:
+  - choose 4-5 spacing steps only
+  - remove arbitrary one-off values
+solution: |
+  Define rhythm at section, card, and text-group levels.
+  Example pattern: section `py-8`, card `p-4`, internal stack `space-y-2`.
+nextLesson: responsive-design
+quiz:
+  - question: "What is a strong spacing practice?"
+    options:
+      - "Random values per element"
+      - "Repeat a small spacing scale consistently"
+      - "No spacing between elements"
+      - "Use only margins"
+    correct: 1
+    explanation: "Consistency creates visual rhythm and maintainability."
+  - question: "Where should spacing rhythm often be controlled?"
+    options:
+      - "By each child independently"
+      - "At parent container and pattern level"
+      - "In JavaScript state"
+      - "In metadata fields"
+    correct: 1
+    explanation: "Container-level rhythm simplifies predictable layout behavior."
+---
+
+## Introduction
+
+Most interfaces fail visually because spacing is inconsistent, not because components are missing.
+
+## Theory
+
+Treat spacing as a system. Repeat a limited set of values for section, component, and inline rhythm.
+
+## Interactive Demo
+
+Use box-model tool and compare a random-spacing layout against a scaled-spacing layout.
+
+## Summary
+
+You can now enforce spacing consistency across pages.
+
+## Next Lesson
+
+Continue to `responsive-design`.

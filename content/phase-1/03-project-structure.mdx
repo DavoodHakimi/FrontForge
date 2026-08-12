@@ -1,0 +1,77 @@
+---
+title: "Project Structure"
+slug: project-structure
+phase: 1
+phaseTitle: "Next.js Fundamentals"
+order: 3
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Navigate key folders in a Next.js App Router codebase"
+  - "Separate content, UI components, and utilities"
+  - "Understand where new code should be added"
+interactive: routing-visualizer
+hints:
+  - "`app/` defines routes, `components/` defines reusable UI, `lib/` defines shared logic."
+  - "Treat folder ownership like backend service boundaries."
+challenge: |
+  Map these responsibilities to folders:
+  - Route pages and layouts
+  - Reusable widgets
+  - Lesson content loading
+  - Shared type contracts
+
+  Then explain one anti-pattern caused by mixing these responsibilities.
+solution: |
+  Typical mapping:
+  - Routes/layouts -> `src/app/`
+  - Reusable UI -> `src/components/`
+  - Content and utilities -> `src/lib/`
+  - Types -> `src/types/`
+
+  Anti-pattern: placing app-specific route logic inside reusable UI components tightly couples concerns.
+nextLesson: app-router
+quiz:
+  - question: "Which folder typically defines route segments in App Router projects?"
+    options:
+      - "src/components"
+      - "src/app"
+      - "src/types"
+      - "public"
+    correct: 1
+    explanation: "`src/app` is the routing root in App Router architecture."
+  - question: "Where should shared type contracts usually live?"
+    options:
+      - "public"
+      - "src/types"
+      - "content"
+      - "node_modules"
+    correct: 1
+    explanation: "Keeping contracts centralized improves consistency and reuse."
+---
+
+## Introduction
+
+Project structure is an architectural tool. Good structure reduces cognitive load and speeds up feature delivery.
+
+## Theory
+
+Use directory boundaries intentionally:
+
+- `app/`: route composition
+- `components/`: reusable rendering units
+- `lib/`: data/content helpers and shared logic
+- `types/`: domain contracts
+- `content/`: curriculum source files
+
+## Interactive Demo
+
+Open one file from each folder and state its role in one sentence.
+
+## Summary
+
+You can now place new code without guesswork.
+
+## Next Lesson
+
+Continue to `app-router`.

@@ -1,0 +1,47 @@
+---
+title: "React.memo"
+slug: react-memo
+phase: 7
+phaseTitle: "Advanced React"
+order: 8
+duration: "18 min"
+difficulty: intermediate
+objectives:
+  - "Use React.memo to avoid unnecessary child renders"
+  - "Understand shallow prop comparison"
+  - "Know when memo boundaries help or hurt"
+interactive: react-render
+hints:
+  - "Memo works best with stable props."
+  - "Unstable object/function props can defeat memo benefits."
+challenge: |
+  Wrap one frequently rendered child component with `React.memo` and stabilize its props.
+solution: |
+  Add memo boundary to expensive child and ensure parent passes stable references where needed.
+nextLesson: debugging-with-react-devtools
+quiz:
+  - question: "React.memo primarily skips re-render when:"
+    options: ["Parent never re-renders", "Props are shallow-equal", "State always changes", "Context updates"]
+    correct: 1
+    explanation: "Memo uses shallow prop comparison to decide if child render is needed."
+---
+
+## Introduction
+
+`React.memo` is useful when re-render cost is meaningful and inputs remain stable.
+
+## Theory
+
+It is a selective boundary, not a blanket optimization for every component.
+
+## Interactive Demo
+
+Measure child render frequency with and without memo.
+
+## Summary
+
+You can now use `React.memo` effectively with stable prop patterns.
+
+## Next Lesson
+
+Continue to `debugging-with-react-devtools`.

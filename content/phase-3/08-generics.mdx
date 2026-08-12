@@ -1,0 +1,47 @@
+---
+title: "Generics"
+slug: generics
+phase: 3
+phaseTitle: "TypeScript"
+order: 8
+duration: "22 min"
+difficulty: intermediate
+objectives:
+  - "Use generics for reusable typed functions"
+  - "Preserve type information across transformations"
+  - "Apply constraints with `extends`"
+interactive: react-render
+hints:
+  - "Start with identity-style helpers, then add constraints."
+  - "Generics should improve inference, not hide types."
+challenge: |
+  Write a generic `pickFields<T, K extends keyof T>()` utility and use it on lesson objects.
+solution: |
+  Generic key constraints preserve safety and autocomplete for selected fields.
+nextLesson: utility-types
+quiz:
+  - question: "Main benefit of generics is:"
+    options: ["Avoiding all annotations", "Reusable logic with preserved type relationships", "Faster runtime", "Removing unions"]
+    correct: 1
+    explanation: "Generics keep logic reusable while retaining precise types."
+---
+
+## Introduction
+
+Generics let you write reusable utilities without sacrificing correctness.
+
+## Theory
+
+Type parameters capture relationships between inputs and outputs.
+
+## Interactive Demo
+
+Implement a generic helper and inspect inferred return types at call sites.
+
+## Summary
+
+You can now use generics to scale typed utilities cleanly.
+
+## Next Lesson
+
+Continue to `utility-types`.

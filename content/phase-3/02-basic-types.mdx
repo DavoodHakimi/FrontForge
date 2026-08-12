@@ -1,0 +1,47 @@
+---
+title: "Basic Types"
+slug: basic-types
+phase: 3
+phaseTitle: "TypeScript"
+order: 2
+duration: "18 min"
+difficulty: beginner
+objectives:
+  - "Use primitive and object types"
+  - "Annotate variables and constants clearly"
+  - "Avoid `any` in basic code paths"
+interactive: dom-viewer
+hints:
+  - "Start with string, number, boolean, and object literals."
+  - "Use explicit type annotations when intent is unclear."
+challenge: |
+  Type these values: lesson title, duration minutes, completion flag, and lesson metadata object.
+solution: |
+  Use `string`, `number`, `boolean`, and typed object shapes for predictable contracts.
+nextLesson: type-inference
+quiz:
+  - question: "Which type should be avoided by default?"
+    options: ["string", "number", "any", "boolean"]
+    correct: 2
+    explanation: "`any` removes safety and should be a last resort."
+---
+
+## Introduction
+
+Basic types are the foundation for all advanced TypeScript features.
+
+## Theory
+
+Use explicit types where they improve readability, and rely on inference where obvious.
+
+## Interactive Demo
+
+Create a typed object and intentionally assign wrong field types to see compiler errors.
+
+## Summary
+
+You can now model core values with TypeScript primitives and objects.
+
+## Next Lesson
+
+Continue to `type-inference`.

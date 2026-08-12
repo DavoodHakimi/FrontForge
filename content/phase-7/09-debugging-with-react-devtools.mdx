@@ -1,0 +1,47 @@
+---
+title: "Debugging with React DevTools"
+slug: debugging-with-react-devtools
+phase: 7
+phaseTitle: "Advanced React"
+order: 9
+duration: "20 min"
+difficulty: intermediate
+objectives:
+  - "Use Components and Profiler tabs effectively"
+  - "Inspect props/state changes across renders"
+  - "Trace render bottlenecks with evidence"
+interactive: react-render
+hints:
+  - "Profiler is for performance traces, not just hierarchy browsing."
+  - "Check why each component rendered."
+challenge: |
+  Profile one interaction and identify the top two components with avoidable render cost.
+solution: |
+  Use Profiler flame/chart views and render reason inspection to locate avoidable updates.
+nextLesson: error-boundaries
+quiz:
+  - question: "React DevTools Profiler helps answer:"
+    options: ["DNS latency", "Which components re-render and why", "CSS specificity only", "Build artifact size"]
+    correct: 1
+    explanation: "Profiler shows render timing and update paths in component trees."
+---
+
+## Introduction
+
+Advanced React debugging requires tooling, not guesswork.
+
+## Theory
+
+DevTools helps map state and prop changes to observed render behavior.
+
+## Interactive Demo
+
+Record one user flow and annotate render hotspots with likely causes.
+
+## Summary
+
+You can now debug React behavior with stronger evidence.
+
+## Next Lesson
+
+Continue to `error-boundaries`.

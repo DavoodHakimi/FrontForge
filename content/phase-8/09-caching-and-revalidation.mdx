@@ -1,0 +1,47 @@
+---
+title: "Caching and Revalidation"
+slug: caching-and-revalidation
+phase: 8
+phaseTitle: "Advanced Next.js"
+order: 9
+duration: "24 min"
+difficulty: intermediate
+objectives:
+  - "Understand cache behavior in App Router"
+  - "Choose revalidation intervals intentionally"
+  - "Balance freshness and performance"
+interactive: routing-visualizer
+hints:
+  - "Not all data needs real-time freshness."
+  - "Revalidation strategy should match business requirements."
+challenge: |
+  Define caching strategy for three pages: static docs, lesson list, and user-personalized progress view.
+solution: |
+  Use static caching for docs, timed revalidation for lesson list, and dynamic fetch for personalized progress.
+nextLesson: streaming-and-progressive-rendering
+quiz:
+  - question: "Revalidation is mainly about:"
+    options: ["Theme switching", "Controlling data freshness vs performance", "Adding routes", "Compiling TypeScript"]
+    correct: 1
+    explanation: "It manages when cached content should be refreshed."
+---
+
+## Introduction
+
+Caching strategy has major impact on user experience and infra cost.
+
+## Theory
+
+Choose cache policies by data volatility and user expectations.
+
+## Interactive Demo
+
+Simulate stale data scenarios and verify revalidation behavior meets requirements.
+
+## Summary
+
+You can now design practical cache and revalidation strategies.
+
+## Next Lesson
+
+Continue to `streaming-and-progressive-rendering`.

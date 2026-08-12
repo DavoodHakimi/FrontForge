@@ -1,0 +1,50 @@
+---
+title: "Debugging TypeScript Errors"
+slug: debugging-typescript-errors
+phase: 3
+phaseTitle: "TypeScript"
+order: 12
+duration: "20 min"
+difficulty: intermediate
+objectives:
+  - "Read TS error messages effectively"
+  - "Locate root cause instead of patching symptoms"
+  - "Use narrowing and contract fixes to resolve errors"
+interactive: dom-viewer
+hints:
+  - "Start from the first meaningful error in the chain."
+  - "Fix source type mismatch, not downstream casts."
+challenge: |
+  Take three TypeScript errors and for each write:
+  - root cause
+  - minimal correct fix
+  - why that fix is safer than `as any`
+solution: |
+  A good workflow: read message -> inspect expected vs actual type -> fix contract or narrowing -> recheck dependent errors.
+nextLesson: phase-project
+quiz:
+  - question: "Best first step when many TS errors appear?"
+    options: ["Cast everything to any", "Fix earliest root cause error", "Delete types", "Disable checker"]
+    correct: 1
+    explanation: "Many errors cascade from one upstream mismatch."
+---
+
+## Introduction
+
+TypeScript debugging is a systems skill: resolve causes, not symptoms.
+
+## Theory
+
+Error messages describe contract mismatches. Learn to map expected/actual types quickly.
+
+## Interactive Demo
+
+Introduce one intentional mismatch and practice tracing compiler output to root cause.
+
+## Summary
+
+You can now diagnose and fix TS issues efficiently.
+
+## Next Lesson
+
+Continue to `phase-project`.

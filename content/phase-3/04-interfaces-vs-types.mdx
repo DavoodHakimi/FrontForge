@@ -1,0 +1,47 @@
+---
+title: "Interfaces vs Types"
+slug: interfaces-vs-types
+phase: 3
+phaseTitle: "TypeScript"
+order: 4
+duration: "18 min"
+difficulty: beginner
+objectives:
+  - "Understand differences between interface and type"
+  - "Choose patterns consistently in a codebase"
+  - "Use extension/composition safely"
+interactive: react-render
+hints:
+  - "Interfaces are commonly used for object contracts."
+  - "Type aliases are flexible for unions and mapped types."
+challenge: |
+  Model a `Lesson` contract once with `interface` and once with `type`, then extend both.
+solution: |
+  Both can model object shapes. Prefer team conventions: interfaces for object APIs, type aliases for unions/composition-heavy scenarios.
+nextLesson: functions-and-objects
+quiz:
+  - question: "Which is often preferred for union composition?"
+    options: ["interface", "type alias", "enum", "namespace"]
+    correct: 1
+    explanation: "Type aliases are convenient for unions and advanced compositions."
+---
+
+## Introduction
+
+Both tools are useful. Consistency and intent matter more than rigid ideology.
+
+## Theory
+
+Pick conventions that fit your team and keep contracts readable.
+
+## Interactive Demo
+
+Convert one existing object contract between interface and type to compare ergonomics.
+
+## Summary
+
+You can now choose between interfaces and type aliases with clear rationale.
+
+## Next Lesson
+
+Continue to `functions-and-objects`.

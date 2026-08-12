@@ -1,0 +1,47 @@
+---
+title: "Theme Switcher and Events"
+slug: theme-switcher-and-events
+phase: 4
+phaseTitle: "JavaScript by Features"
+order: 5
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Handle click events for theme toggling"
+  - "Understand event-driven state updates"
+  - "Reflect state in UI classes or tokens"
+interactive: event-loop
+hints:
+  - "Treat toggle as a pure state transition."
+  - "Keep event handler logic concise."
+challenge: |
+  Implement a basic light/dark toggle with button click and visible label update.
+solution: |
+  Use state boolean and click handler to flip value. Bind resulting state to label and theme class/token usage.
+nextLesson: local-storage-and-persistence
+quiz:
+  - question: "A theme toggle is primarily what pattern?"
+    options: ["Network request", "Event -> state transition -> rerender", "Sort comparator", "Tuple mapping"]
+    correct: 1
+    explanation: "UI event handlers trigger state updates that drive view changes."
+---
+
+## Introduction
+
+Event-driven state transitions are a core frontend pattern.
+
+## Theory
+
+Small deterministic handlers keep UI behavior predictable and testable.
+
+## Interactive Demo
+
+Add console logs before and after state updates to inspect transition timing.
+
+## Summary
+
+You can now implement clean event-driven UI toggles.
+
+## Next Lesson
+
+Continue to `local-storage-and-persistence`.

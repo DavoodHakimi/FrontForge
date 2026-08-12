@@ -1,0 +1,48 @@
+---
+title: "Error Boundaries and Error Pages"
+slug: error-boundaries-and-error-pages
+phase: 8
+phaseTitle: "Advanced Next.js"
+order: 5
+duration: "22 min"
+difficulty: intermediate
+objectives:
+  - "Handle route and component failures gracefully"
+  - "Use Next.js error boundaries/pages effectively"
+  - "Preserve usability during partial failures"
+interactive: react-render
+hints:
+  - "Separate not-found states from unexpected errors."
+  - "Provide useful fallback messages and recovery actions."
+challenge: |
+  Add robust error handling for a route with dynamic params and data fetch failures.
+solution: |
+  Use not-found handling for missing entities and error boundaries/pages for unexpected failures.
+  Keep unaffected UI sections functional.
+nextLesson: dynamic-routes
+quiz:
+  - question: "Why separate not-found from generic errors?"
+    options: ["No difference", "They represent different failure semantics", "For styling only", "To disable caching"]
+    correct: 1
+    explanation: "Missing resources and runtime failures need distinct handling paths."
+---
+
+## Introduction
+
+Resilient apps handle expected and unexpected failures with clear UX paths.
+
+## Theory
+
+Error boundaries and route-level fallbacks reduce failure blast radius.
+
+## Interactive Demo
+
+Trigger controlled not-found and runtime error cases and verify distinct user outcomes.
+
+## Summary
+
+You can now implement stronger error handling in App Router flows.
+
+## Next Lesson
+
+Continue to `dynamic-routes`.

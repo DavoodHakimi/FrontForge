@@ -1,0 +1,47 @@
+---
+title: "Metadata and SEO"
+slug: metadata-and-seo
+phase: 8
+phaseTitle: "Advanced Next.js"
+order: 8
+duration: "20 min"
+difficulty: intermediate
+objectives:
+  - "Configure route-level metadata correctly"
+  - "Understand SEO impact of titles/descriptions/structured metadata"
+  - "Avoid duplicated or inconsistent metadata"
+interactive: dom-viewer
+hints:
+  - "Metadata should be route-accurate and content-specific."
+  - "Keep titles and descriptions meaningful, not generic."
+challenge: |
+  Implement metadata for course index and lesson detail pages with dynamic title composition.
+solution: |
+  Define route-aware metadata and ensure each page exposes clear, unique title/description.
+nextLesson: caching-and-revalidation
+quiz:
+  - question: "Good metadata practice is to:"
+    options: ["Reuse one title everywhere", "Set route-specific metadata", "Avoid descriptions", "Use random keywords"]
+    correct: 1
+    explanation: "Route-specific metadata improves discoverability and clarity."
+---
+
+## Introduction
+
+Metadata is a product quality concern for search, sharing, and clarity.
+
+## Theory
+
+Keep metadata close to route intent and avoid stale generic values.
+
+## Interactive Demo
+
+Inspect generated head output and confirm dynamic metadata matches current route.
+
+## Summary
+
+You can now implement stronger SEO metadata practices in Next.js.
+
+## Next Lesson
+
+Continue to `caching-and-revalidation`.

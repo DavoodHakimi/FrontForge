@@ -1,0 +1,47 @@
+---
+title: "Loading UI and Suspense"
+slug: loading-ui-and-suspense
+phase: 8
+phaseTitle: "Advanced Next.js"
+order: 4
+duration: "22 min"
+difficulty: intermediate
+objectives:
+  - "Use loading boundaries for better perceived performance"
+  - "Apply Suspense for async UI segments"
+  - "Design graceful partial-loading experiences"
+interactive: react-render
+hints:
+  - "Loading UI should mirror likely final structure."
+  - "Place boundaries around meaningful async segments."
+challenge: |
+  Add loading fallback for a slow lesson detail section while keeping page shell interactive.
+solution: |
+  Use route-level loading UI and Suspense boundaries to keep core layout responsive during async fetch.
+nextLesson: error-boundaries-and-error-pages
+quiz:
+  - question: "Suspense boundaries are useful because they:"
+    options: ["Disable async", "Allow partial UI to render while waiting", "Replace caching", "Force client-only rendering"]
+    correct: 1
+    explanation: "Suspense enables progressive rendering of available UI segments."
+---
+
+## Introduction
+
+Loading design is part of product quality, not a fallback afterthought.
+
+## Theory
+
+Use boundaries to control where waiting states appear and keep unaffected UI usable.
+
+## Interactive Demo
+
+Simulate delayed fetch and compare full-page blocking vs segmented loading boundaries.
+
+## Summary
+
+You can now build better loading experiences using Suspense patterns.
+
+## Next Lesson
+
+Continue to `error-boundaries-and-error-pages`.

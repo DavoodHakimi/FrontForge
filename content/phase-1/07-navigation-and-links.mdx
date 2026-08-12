@@ -1,0 +1,66 @@
+---
+title: "Navigation and Links"
+slug: navigation-and-links
+phase: 1
+phaseTitle: "Next.js Fundamentals"
+order: 7
+duration: "18 min"
+difficulty: beginner
+objectives:
+  - "Use next/link for client-side navigation"
+  - "Understand when to use programmatic navigation"
+  - "Build active-state navigation patterns"
+interactive: routing-visualizer
+hints:
+  - "Prefer `<Link>` for declarative navigation."
+  - "Use router methods for action-driven transitions."
+challenge: |
+  Build a small nav list with links to three course routes.
+  Add active link highlighting based on current pathname.
+solution: |
+  Use `<Link>` for route entries and `usePathname()` in a Client Component for active styling.
+  This gives smooth transitions and clear navigation context.
+nextLesson: server-vs-client-components-introduction
+quiz:
+  - question: "Why use `next/link` over plain anchor tags for internal routes?"
+    options:
+      - "It is required by TypeScript"
+      - "It enables client-side navigation and prefetching"
+      - "It disables SEO"
+      - "It only works in development"
+    correct: 1
+    explanation: "`Link` improves navigation performance and preserves app state better."
+  - question: "Which hook is commonly used to read current route path in client nav components?"
+    options:
+      - "useParams"
+      - "usePathname"
+      - "useMemo"
+      - "useReducer"
+    correct: 1
+    explanation: "`usePathname` is used for active-link logic."
+---
+
+## Introduction
+
+Navigation quality strongly affects product feel. Fast transitions and clear active states improve usability immediately.
+
+## Theory
+
+Two navigation styles:
+
+- declarative: `<Link href="...">`
+- programmatic: `router.push("...")` from user actions
+
+Use declarative by default and programmatic only when navigation is triggered by logic.
+
+## Interactive Demo
+
+Build active navigation and verify route changes do not trigger full page reload.
+
+## Summary
+
+You can now implement clear, performant internal navigation in App Router.
+
+## Next Lesson
+
+Continue to `server-vs-client-components-introduction`.

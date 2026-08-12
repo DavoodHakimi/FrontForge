@@ -1,0 +1,50 @@
+---
+title: "Error Handling and Debugging"
+slug: error-handling-and-debugging
+phase: 4
+phaseTitle: "JavaScript by Features"
+order: 11
+duration: "20 min"
+difficulty: intermediate
+objectives:
+  - "Handle failures gracefully in feature flows"
+  - "Use logs and DevTools to trace issues"
+  - "Differentiate user-facing and developer-facing errors"
+interactive: dom-viewer
+hints:
+  - "Capture context in logs, not just generic messages."
+  - "Show clear fallback UI for recoverable failures."
+challenge: |
+  Add error handling to one previous feature and produce:
+  - user message
+  - retry action
+  - useful developer console context
+solution: |
+  Implement layered handling: user-safe message + actionable retry + structured debug logs.
+nextLesson: javascript-best-practices
+quiz:
+  - question: "Good frontend error handling should include:"
+    options: ["Silent failures", "User feedback and diagnostic context", "Only stack traces", "No retries"]
+    correct: 1
+    explanation: "Both user experience and debugging needs matter."
+---
+
+## Introduction
+
+Reliable products assume failures will happen and handle them intentionally.
+
+## Theory
+
+Design errors as part of normal control flow, with recoverability and observability.
+
+## Interactive Demo
+
+Trigger a controlled failure and verify retry plus clear messaging behavior.
+
+## Summary
+
+You can now implement practical error handling patterns.
+
+## Next Lesson
+
+Continue to `javascript-best-practices`.

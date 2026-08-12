@@ -1,0 +1,48 @@
+---
+title: "Type Inference"
+slug: type-inference
+phase: 3
+phaseTitle: "TypeScript"
+order: 3
+duration: "16 min"
+difficulty: beginner
+objectives:
+  - "Understand how TypeScript infers types"
+  - "Know when to rely on inference vs annotate"
+  - "Avoid accidental widening"
+interactive: react-render
+hints:
+  - "Inference is strong for local constants and returns."
+  - "Annotate public APIs and complex boundaries."
+challenge: |
+  Compare inferred types for `const`, `let`, and function returns.
+  Note where explicit annotations improve clarity.
+solution: |
+  Inference works well for local values; explicit annotations are useful for exported interfaces and function signatures.
+nextLesson: interfaces-vs-types
+quiz:
+  - question: "Type inference is usually strongest for:"
+    options: ["Local obvious values", "Unknown API payloads", "Dynamic JSON always", "External runtime state"]
+    correct: 0
+    explanation: "Local values with clear initialization infer well."
+---
+
+## Introduction
+
+Inference reduces boilerplate, but intentional annotations improve team readability.
+
+## Theory
+
+Use inference for implementation details; annotate contracts at module boundaries.
+
+## Interactive Demo
+
+Hover variables and function returns in editor to inspect inferred types.
+
+## Summary
+
+You can now balance inference and explicit typing effectively.
+
+## Next Lesson
+
+Continue to `interfaces-vs-types`.

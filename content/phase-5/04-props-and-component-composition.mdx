@@ -1,0 +1,47 @@
+---
+title: "Props and Component Composition"
+slug: props-and-component-composition
+phase: 5
+phaseTitle: "React"
+order: 4
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Pass data via props effectively"
+  - "Compose components through children and reusable shells"
+  - "Keep component APIs focused"
+interactive: react-render
+hints:
+  - "Props are inputs to components."
+  - "Prefer composition over giant configurable components."
+challenge: |
+  Create a reusable `Panel` component that composes custom header and body children.
+solution: |
+  Use props for simple values and `children` for flexible nested content regions.
+nextLesson: state-and-reactivity
+quiz:
+  - question: "Props in React are best described as:"
+    options: ["Mutable local state", "Inputs passed from parent", "Global variables", "Hook return values"]
+    correct: 1
+    explanation: "Props are parent-provided inputs to child components."
+---
+
+## Introduction
+
+Props and composition are how React components communicate and scale.
+
+## Theory
+
+Design component APIs for clarity: minimal required props, composable slots, predictable output.
+
+## Interactive Demo
+
+Refactor a duplicated UI block into one composed component.
+
+## Summary
+
+You can now build reusable components with clean prop boundaries.
+
+## Next Lesson
+
+Continue to `state-and-reactivity`.

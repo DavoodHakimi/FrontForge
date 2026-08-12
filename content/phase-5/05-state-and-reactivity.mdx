@@ -1,0 +1,47 @@
+---
+title: "State and Reactivity"
+slug: state-and-reactivity
+phase: 5
+phaseTitle: "React"
+order: 5
+duration: "22 min"
+difficulty: beginner
+objectives:
+  - "Use component state for interactive UI"
+  - "Understand render updates from state changes"
+  - "Avoid direct state mutation"
+interactive: react-render
+hints:
+  - "State updates should create new values, not mutate existing ones."
+  - "Render output should always derive from current state."
+challenge: |
+  Build a lesson progress toggle that updates completed state and count reactively.
+solution: |
+  Use state setters and derive display values from state on each render.
+nextLesson: handling-events
+quiz:
+  - question: "Why avoid direct mutation of state objects?"
+    options: ["It improves CSS", "It can break predictable re-render behavior", "It speeds DNS", "It avoids hooks"]
+    correct: 1
+    explanation: "React relies on value changes to detect updates reliably."
+---
+
+## Introduction
+
+State is the engine of interactive React UI.
+
+## Theory
+
+When state changes, React re-renders affected components with the new state snapshot.
+
+## Interactive Demo
+
+Change one piece of state and observe which UI parts update.
+
+## Summary
+
+You can now manage local state and reactive rendering correctly.
+
+## Next Lesson
+
+Continue to `handling-events`.

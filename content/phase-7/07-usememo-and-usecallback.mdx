@@ -1,0 +1,47 @@
+---
+title: "useMemo and useCallback"
+slug: usememo-and-usecallback
+phase: 7
+phaseTitle: "Advanced React"
+order: 7
+duration: "24 min"
+difficulty: intermediate
+objectives:
+  - "Use memoization hooks with clear intent"
+  - "Stabilize expensive calculations and callbacks"
+  - "Avoid overusing memoization"
+interactive: react-render
+hints:
+  - "Memoize only when it solves a measured problem."
+  - "Dependency arrays must reflect real inputs."
+challenge: |
+  Memoize one derived lesson list and one callback prop passed to a heavy child component.
+solution: |
+  Use `useMemo` for expensive derivation and `useCallback` for stable function identity where it reduces child re-renders.
+nextLesson: react-memo
+quiz:
+  - question: "When should useMemo/useCallback be added?"
+    options: ["Always by default", "After identifying real performance impact", "Only in small components", "Never"]
+    correct: 1
+    explanation: "Memoization adds complexity and should be justified by measured need."
+---
+
+## Introduction
+
+Memoization is a tool, not a default coding style.
+
+## Theory
+
+Stabilize values or callbacks when identity changes cause meaningful downstream cost.
+
+## Interactive Demo
+
+Compare render counts before and after targeted memoization.
+
+## Summary
+
+You can now apply memoization hooks with practical judgment.
+
+## Next Lesson
+
+Continue to `react-memo`.

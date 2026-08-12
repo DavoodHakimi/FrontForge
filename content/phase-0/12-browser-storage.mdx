@@ -1,0 +1,75 @@
+---
+title: "Browser Storage"
+slug: browser-storage
+phase: 0
+phaseTitle: "Browser Fundamentals"
+order: 12
+duration: "18 min"
+difficulty: beginner
+objectives:
+  - "Understand LocalStorage basics"
+  - "Know persistence and scope limitations"
+  - "Use storage for simple client-side progress state"
+interactive: dom-viewer
+hints:
+  - "LocalStorage stores strings only."
+  - "Use JSON.stringify/parse for objects."
+challenge: |
+  Save a small object in LocalStorage:
+  - currentLesson
+  - completedCount
+
+  Then reload and restore it into the UI.
+solution: |
+  Use:
+  - `localStorage.setItem(key, JSON.stringify(value))`
+  - `JSON.parse(localStorage.getItem(key) ?? 'null')`
+
+  This is the same persistence model used for FrontForge progress tracking.
+nextLesson: phase-project
+quiz:
+  - question: "What data type does LocalStorage store directly?"
+    options:
+      - "Objects"
+      - "Arrays"
+      - "Strings"
+      - "Functions"
+    correct: 2
+    explanation: "Non-string values must be serialized manually."
+  - question: "What is a common use of LocalStorage in this project?"
+    options:
+      - "Server authentication"
+      - "Persist lesson progress locally"
+      - "Render tree caching"
+      - "DNS resolution"
+    correct: 1
+    explanation: "Progress is intentionally stored locally without backend dependencies."
+---
+
+## Introduction
+
+Local client persistence is enough for many learning and productivity interfaces.
+
+## Theory
+
+LocalStorage is synchronous key-value storage scoped by origin.
+
+Use cases:
+
+- preferences
+- progress snapshots
+- lightweight cached UI state
+
+Avoid storing sensitive secrets or large datasets.
+
+## Interactive Demo
+
+Store and restore a JSON object, then inspect values in DevTools Application tab.
+
+## Summary
+
+You can now persist small browser-side state safely and intentionally.
+
+## Next Lesson
+
+Continue to `phase-project`.

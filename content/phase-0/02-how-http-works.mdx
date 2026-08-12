@@ -1,0 +1,76 @@
+---
+title: "How HTTP Works"
+slug: how-http-works
+phase: 0
+phaseTitle: "Browser Fundamentals"
+order: 2
+duration: "18 min"
+difficulty: beginner
+objectives:
+  - "Understand request/response structure"
+  - "Recognize methods, headers, and status classes"
+  - "Use Network tab to inspect real HTTP traffic"
+interactive: dom-viewer
+hints:
+  - "Start by inspecting the document request first."
+  - "Group status codes by class (2xx, 3xx, 4xx, 5xx)."
+challenge: |
+  Open DevTools Network tab and inspect one page load.
+  Capture:
+  1. Document request method and status
+  2. Two request headers and two response headers
+  3. One redirected request (if present)
+solution: |
+  Typical findings:
+  - Method: GET
+  - Status: 200 OK (or redirect chain then 200)
+  - Request headers: Accept, User-Agent
+  - Response headers: Content-Type, Cache-Control
+
+  Insight: one navigation can produce many independent HTTP requests.
+nextLesson: dns
+quiz:
+  - question: "Which method should be safe for retrieval-only operations?"
+    options:
+      - "POST"
+      - "GET"
+      - "PATCH"
+      - "DELETE"
+    correct: 1
+    explanation: "GET is designed for retrieval without modifying server state."
+  - question: "What does 404 indicate?"
+    options:
+      - "Server crash"
+      - "Resource not found"
+      - "Redirect"
+      - "Success"
+    correct: 1
+    explanation: "404 means the server cannot find the requested resource."
+---
+
+## Introduction
+
+HTTP is the contract between browser and server. If this contract is unclear, frontend and backend debugging both slow down.
+
+## Theory
+
+HTTP message parts:
+
+- request line/method
+- headers
+- optional body
+- response status/headers/body
+
+Browser behavior adds one twist: it automatically follows redirects and requests discovered subresources.
+
+## Interactive Demo
+
+Inspect the waterfall and compare request start times to see parallel resource loading.
+
+## Summary
+
+You can now inspect and reason about browser HTTP traffic like a systems engineer.
+
+## Next Lesson
+
+Continue to `dns`.

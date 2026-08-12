@@ -1,0 +1,47 @@
+---
+title: "useEffect and Side Effects"
+slug: useeffect-and-side-effects
+phase: 5
+phaseTitle: "React"
+order: 11
+duration: "24 min"
+difficulty: intermediate
+objectives:
+  - "Use useEffect for side effects"
+  - "Understand dependency arrays"
+  - "Handle cleanup correctly"
+interactive: event-loop
+hints:
+  - "Effects synchronize component with external systems."
+  - "Always clean up subscriptions and timers when needed."
+challenge: |
+  Add an effect that listens to window resize and updates displayed viewport width. Include cleanup.
+solution: |
+  Use `useEffect` to attach listener on mount and remove it in cleanup to prevent leaks.
+nextLesson: useref-and-dom-interaction
+quiz:
+  - question: "What is cleanup in useEffect mainly for?"
+    options: ["Styling", "Removing side-effect resources", "Sorting arrays", "Rendering lists"]
+    correct: 1
+    explanation: "Cleanup prevents stale subscriptions and resource leaks."
+---
+
+## Introduction
+
+Side effects require controlled lifecycle handling to avoid subtle bugs.
+
+## Theory
+
+Effects run after render and should be scoped by dependency arrays plus cleanup logic.
+
+## Interactive Demo
+
+Create and remove an interval in effect to verify cleanup behavior.
+
+## Summary
+
+You can now manage side effects with `useEffect` safely.
+
+## Next Lesson
+
+Continue to `useref-and-dom-interaction`.

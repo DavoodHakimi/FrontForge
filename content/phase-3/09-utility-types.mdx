@@ -1,0 +1,50 @@
+---
+title: "Utility Types"
+slug: utility-types
+phase: 3
+phaseTitle: "TypeScript"
+order: 9
+difficulty: intermediate
+duration: "20 min"
+objectives:
+  - "Use built-in utility types effectively"
+  - "Model partial, required, picked, and omitted shapes"
+  - "Reduce duplicate type declarations"
+interactive: react-render
+hints:
+  - "Start with Partial, Pick, Omit, and Record."
+  - "Use utilities to express intent, not cleverness."
+challenge: |
+  Create types for:
+  - editable lesson draft
+  - lesson list card preview
+  - lesson map by slug
+solution: |
+  Use `Partial<Lesson>`, `Pick<Lesson, ...>`, and `Record<string, Lesson>` patterns as appropriate.
+nextLesson: typing-react-components
+quiz:
+  - question: "Which utility marks all properties optional?"
+    options: ["Required", "Pick", "Partial", "Record"]
+    correct: 2
+    explanation: "`Partial<T>` converts all fields to optional."
+---
+
+## Introduction
+
+Utility types help you shape data contracts quickly and consistently.
+
+## Theory
+
+They are composable building blocks for common transformation patterns.
+
+## Interactive Demo
+
+Refactor duplicated manual types into utility-type equivalents.
+
+## Summary
+
+You can now model common type variants with less duplication.
+
+## Next Lesson
+
+Continue to `typing-react-components`.

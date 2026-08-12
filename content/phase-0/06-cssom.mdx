@@ -1,0 +1,66 @@
+---
+title: "CSSOM"
+slug: cssom
+phase: 0
+phaseTitle: "Browser Fundamentals"
+order: 6
+duration: "18 min"
+difficulty: beginner
+objectives:
+  - "Understand CSS parsing into CSSOM"
+  - "Know why CSS can delay first render"
+  - "Reason about style recalculation costs"
+interactive: box-model
+hints:
+  - "Render tree creation depends on CSSOM completeness."
+  - "Large or blocking stylesheets can delay first paint."
+challenge: |
+  Inspect a page with multiple stylesheets.
+  Identify:
+  1. Which CSS file arrives last
+  2. Whether first meaningful render waits for it
+  3. One strategy to reduce render delay
+solution: |
+  CSS is parsed into CSSOM before style-complete rendering.
+  Late critical CSS can delay first render.
+
+  Common strategies: reduce critical CSS size, avoid unnecessary blocking styles, split non-critical CSS.
+nextLesson: render-tree
+quiz:
+  - question: "Why can CSS be render-blocking?"
+    options:
+      - "CSS executes JavaScript"
+      - "Render tree needs computed style information"
+      - "CSS disables DOM"
+      - "CSS bypasses network"
+    correct: 1
+    explanation: "Without CSSOM, browser cannot finalize styled render tree."
+  - question: "What does CSSOM represent?"
+    options:
+      - "Parsed style rule/object model"
+      - "Network DNS cache"
+      - "JavaScript call stack"
+      - "Server route table"
+    correct: 0
+    explanation: "CSSOM is the browser's structured model of CSS rules."
+---
+
+## Introduction
+
+CSS is not just presentation text files; it directly affects render timing and performance.
+
+## Theory
+
+Browser parses CSS into CSSOM, then combines with DOM for styled rendering. Style recalculations happen whenever style-affecting changes occur.
+
+## Interactive Demo
+
+Toggle classes on an element and observe style recalculation and paint effects in DevTools.
+
+## Summary
+
+You now understand CSSOM's role in render correctness and startup latency.
+
+## Next Lesson
+
+Continue to `render-tree`.

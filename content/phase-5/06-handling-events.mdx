@@ -1,0 +1,47 @@
+---
+title: "Handling Events"
+slug: handling-events
+phase: 5
+phaseTitle: "React"
+order: 6
+duration: "18 min"
+difficulty: beginner
+objectives:
+  - "Handle user interactions with React event handlers"
+  - "Pass parameters to handlers safely"
+  - "Connect events to state updates"
+interactive: event-loop
+hints:
+  - "Pass function references, not immediate calls, to handlers."
+  - "Keep handlers focused and predictable."
+challenge: |
+  Add click handlers for complete/reset actions on a lesson card and update UI state.
+solution: |
+  Define small handler functions and connect them to state transitions triggered by user events.
+nextLesson: conditional-rendering
+quiz:
+  - question: "In JSX, click handlers should usually receive:"
+    options: ["Immediate function call result", "Function reference", "String name only", "Boolean value"]
+    correct: 1
+    explanation: "Passing a function reference lets React call it on the event."
+---
+
+## Introduction
+
+Events connect user intent to application behavior.
+
+## Theory
+
+React handlers are declarative bindings from UI events to state changes.
+
+## Interactive Demo
+
+Wire multiple buttons to separate handlers and inspect resulting state transitions.
+
+## Summary
+
+You can now implement clean event-driven interactions.
+
+## Next Lesson
+
+Continue to `conditional-rendering`.

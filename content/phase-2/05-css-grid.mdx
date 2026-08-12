@@ -1,0 +1,65 @@
+---
+title: "CSS Grid"
+slug: css-grid
+phase: 2
+phaseTitle: "Tailwind & Layout"
+order: 5
+duration: "22 min"
+difficulty: beginner
+objectives:
+  - "Use grid tracks for two-dimensional layouts"
+  - "Create responsive card matrices"
+  - "Combine grid with flexbox in real pages"
+interactive: grid-playground
+hints:
+  - "Grid is ideal for rows and columns together."
+  - "Use breakpoint column counts to scale layout."
+challenge: |
+  Build a lesson card gallery with:
+  - 1 column on mobile
+  - 2 columns on tablet
+  - 3 columns on desktop
+
+  Keep card heights visually balanced.
+solution: |
+  Use responsive `grid-cols-*` utilities and consistent internal card spacing.
+  Keep content structure consistent across cards to reduce height variance.
+nextLesson: spacing-and-layout-patterns
+quiz:
+  - question: "What is Grid best suited for?"
+    options:
+      - "One-axis nav alignment"
+      - "Two-dimensional row and column layout"
+      - "JavaScript scheduling"
+      - "DNS lookup"
+    correct: 1
+    explanation: "Grid gives explicit control over tracks in both axes."
+  - question: "Which utility controls number of columns at a breakpoint?"
+    options:
+      - "grid-cols-*"
+      - "items-center"
+      - "text-sm"
+      - "relative"
+    correct: 0
+    explanation: "`grid-cols-*` defines column track count."
+---
+
+## Introduction
+
+Grid is the workhorse for dashboards, card walls, and content matrices.
+
+## Theory
+
+Use Grid when placement matters in both dimensions and repeated content should align in track systems.
+
+## Interactive Demo
+
+Use grid playground to switch from 1 to 3 columns and inspect wrapping behavior.
+
+## Summary
+
+You can now build responsive two-dimensional layout structures.
+
+## Next Lesson
+
+Continue to `spacing-and-layout-patterns`.

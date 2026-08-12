@@ -1,0 +1,47 @@
+---
+title: "Typing React Components"
+slug: typing-react-components
+phase: 3
+phaseTitle: "TypeScript"
+order: 10
+duration: "22 min"
+difficulty: intermediate
+objectives:
+  - "Type component props and event handlers"
+  - "Use children and generics in component APIs"
+  - "Avoid common React+TS typing mistakes"
+interactive: react-render
+hints:
+  - "Type props explicitly; avoid loose `any` props."
+  - "Use proper event types for handler signatures."
+challenge: |
+  Type a reusable `LessonCard` component with props for title, duration, difficulty, and `onSelect` callback.
+solution: |
+  Define a props interface and strongly typed callback signature to ensure safe usage across call sites.
+nextLesson: common-typescript-patterns
+quiz:
+  - question: "What should be typed first in React components?"
+    options: ["CSS classes", "Props contract", "File name", "Import order"]
+    correct: 1
+    explanation: "Props define the component API and should be explicit."
+---
+
+## Introduction
+
+Typing component APIs makes UI composition safer and easier to refactor.
+
+## Theory
+
+Strong props and handler signatures catch integration issues before runtime.
+
+## Interactive Demo
+
+Pass wrong prop types to a typed component and inspect compile feedback.
+
+## Summary
+
+You can now build React components with reliable TypeScript contracts.
+
+## Next Lesson
+
+Continue to `common-typescript-patterns`.

@@ -1,0 +1,47 @@
+---
+title: "Where State Should Live"
+slug: where-state-should-live
+phase: 7
+phaseTitle: "Advanced React"
+order: 2
+duration: "20 min"
+difficulty: intermediate
+objectives:
+  - "Place state at the right component level"
+  - "Avoid unnecessary global or duplicated state"
+  - "Improve maintainability through clear ownership"
+interactive: react-render
+hints:
+  - "Keep state as local as possible."
+  - "Lift state only when multiple siblings need it."
+challenge: |
+  Review one page and move one over-lifted state value down to a closer owner component.
+solution: |
+  Localizing state reduces unrelated re-renders and makes component responsibilities clearer.
+nextLesson: custom-hooks
+quiz:
+  - question: "Best default for state placement is:"
+    options: ["Global store first", "Local as possible", "Top-level app only", "URL query only"]
+    correct: 1
+    explanation: "Local state minimizes coupling and unnecessary updates."
+---
+
+## Introduction
+
+State placement is one of the highest-leverage architecture decisions in React.
+
+## Theory
+
+Good ownership keeps data flow simple and avoids accidental complexity.
+
+## Interactive Demo
+
+Trace one feature's state path and identify if ownership is too high or too low.
+
+## Summary
+
+You can now decide where state should live with clearer reasoning.
+
+## Next Lesson
+
+Continue to `custom-hooks`.

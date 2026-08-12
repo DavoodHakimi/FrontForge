@@ -1,0 +1,49 @@
+---
+title: "Using shadcn/ui Effectively"
+slug: using-shadcn-ui-effectively
+phase: 6
+phaseTitle: "Real Components"
+order: 4
+duration: "20 min"
+difficulty: intermediate
+objectives:
+  - "Use shadcn/ui primitives without over-reliance"
+  - "Customize components to match system styles"
+  - "Compose primitives into cohesive sections"
+interactive: react-render
+hints:
+  - "Treat primitives as building blocks, not final screens."
+  - "Keep design tokens consistent with existing app styles."
+challenge: |
+  Build a lesson action panel using shadcn Card, Button, and Badge.
+  Match existing spacing and theme behavior.
+solution: |
+  Compose primitives into a custom section with consistent tokens.
+  Extend behavior via composition instead of editing core primitive internals first.
+nextLesson: dialogs-and-modals
+quiz:
+  - question: "Best use of shadcn/ui in this project is:"
+    options: ["Drop-in full page templates", "Composable primitives in your design system", "Replacing all custom components", "Avoiding Tailwind usage"]
+    correct: 1
+    explanation: "Primitives accelerate development while preserving control."
+---
+
+## Introduction
+
+shadcn/ui helps speed up component development while keeping source ownership.
+
+## Theory
+
+Adopt primitives with intentional customization and composition boundaries.
+
+## Interactive Demo
+
+Build one section with primitives, then compare maintainability against a raw custom implementation.
+
+## Summary
+
+You can now use shadcn/ui as an effective accelerator.
+
+## Next Lesson
+
+Continue to `dialogs-and-modals`.

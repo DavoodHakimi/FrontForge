@@ -1,0 +1,47 @@
+---
+title: "Component Composition Patterns"
+slug: component-composition-patterns
+phase: 7
+phaseTitle: "Advanced React"
+order: 5
+duration: "20 min"
+difficulty: intermediate
+objectives:
+  - "Apply advanced composition patterns"
+  - "Use slots/children patterns effectively"
+  - "Keep component APIs flexible without over-engineering"
+interactive: react-render
+hints:
+  - "Prefer composition over prop explosion."
+  - "Use wrapper components to share layout and behavior."
+challenge: |
+  Refactor a multi-prop panel into composition with named sections.
+solution: |
+  Use children or section components to reduce prop complexity and improve readability.
+nextLesson: performance-and-re-rendering
+quiz:
+  - question: "Composition helps most when:"
+    options: ["You need fewer components", "A component has too many behavior props", "You avoid children", "You remove APIs"]
+    correct: 1
+    explanation: "Composition reduces prop overload and improves extensibility."
+---
+
+## Introduction
+
+Composition patterns keep component systems scalable as requirements grow.
+
+## Theory
+
+Design for structured flexibility, not one mega-component for every case.
+
+## Interactive Demo
+
+Convert one heavily-configured component into composed sections and compare call-site clarity.
+
+## Summary
+
+You can now apply stronger composition patterns in React codebases.
+
+## Next Lesson
+
+Continue to `performance-and-re-rendering`.

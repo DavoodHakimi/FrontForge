@@ -1,0 +1,64 @@
+---
+title: "Box Model"
+slug: box-model
+phase: 2
+phaseTitle: "Tailwind & Layout"
+order: 2
+duration: "18 min"
+difficulty: beginner
+objectives:
+  - "Understand content, padding, border, and margin"
+  - "Map Tailwind spacing utilities to box model layers"
+  - "Debug spacing issues quickly"
+interactive: box-model
+hints:
+  - "Padding is inside border; margin is outside border."
+  - "Spacing bugs often come from mixing margin and gap incorrectly."
+challenge: |
+  Create two stacked cards:
+  - one spaced with margin
+  - one spaced with parent gap
+
+  Compare behavior and explain when each is preferred.
+solution: |
+  Margin is per-element spacing; gap is container-managed spacing for layout children.
+  Prefer gap when parent controls list/grid rhythm.
+nextLesson: display-and-positioning
+quiz:
+  - question: "Which layer sits directly outside content?"
+    options:
+      - "margin"
+      - "padding"
+      - "outline"
+      - "gap"
+    correct: 1
+    explanation: "Padding is the inner space between content and border."
+  - question: "Where is margin applied?"
+    options:
+      - "Inside border"
+      - "Outside border"
+      - "Only on text"
+      - "Only in grid"
+    correct: 1
+    explanation: "Margin creates external spacing around the element box."
+---
+
+## Introduction
+
+Every layout bug eventually reduces to box model math.
+
+## Theory
+
+Box model layers determine actual occupied space and separation behavior.
+
+## Interactive Demo
+
+Adjust padding, border, and margin in the widget and observe total rendered footprint.
+
+## Summary
+
+You can now reason precisely about spacing and element dimensions.
+
+## Next Lesson
+
+Continue to `display-and-positioning`.

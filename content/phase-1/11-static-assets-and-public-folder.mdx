@@ -1,0 +1,63 @@
+---
+title: "Static Assets and Public Folder"
+slug: static-assets-and-public-folder
+phase: 1
+phaseTitle: "Next.js Fundamentals"
+order: 11
+duration: "15 min"
+difficulty: beginner
+objectives:
+  - "Understand how static assets are served in Next.js"
+  - "Use the public folder correctly"
+  - "Avoid broken asset path issues"
+interactive: responsive-viewer
+hints:
+  - "Files in `public/` are served from root URL path."
+  - "`public/logo.svg` is referenced as `/logo.svg`."
+challenge: |
+  Add an image asset and display it in a component.
+  Then intentionally break the path and debug the 404 in Network tab.
+solution: |
+  Place file under `public/` and reference with root-relative path.
+  Example: `public/course-icon.svg` -> `<img src="/course-icon.svg" />`.
+
+  Broken paths typically come from missing leading slash or wrong filename.
+nextLesson: metadata-and-seo-basics
+quiz:
+  - question: "Where should static files for direct URL serving be placed?"
+    options:
+      - "src/assets"
+      - "public/"
+      - "content/"
+      - "node_modules/"
+    correct: 1
+    explanation: "The `public/` folder maps files to root URL paths."
+  - question: "How do you reference `public/logo.svg`?"
+    options:
+      - "./public/logo.svg"
+      - "src/public/logo.svg"
+      - "/logo.svg"
+      - "../logo.svg"
+    correct: 2
+    explanation: "Public assets are accessed from root-relative URL paths."
+---
+
+## Introduction
+
+Asset path mistakes are simple but common. You should be able to diagnose them in seconds.
+
+## Theory
+
+`public/` is a direct static file bucket. Keep pathing predictable and inspect network 404s quickly when assets fail.
+
+## Interactive Demo
+
+Add one image and verify both successful load and deliberate failure case in DevTools Network.
+
+## Summary
+
+You now know how static asset serving works and how to debug path errors.
+
+## Next Lesson
+
+Continue to `metadata-and-seo-basics`.

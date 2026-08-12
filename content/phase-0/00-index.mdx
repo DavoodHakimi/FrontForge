@@ -1,0 +1,72 @@
+---
+title: "Phase 0 Index: Browser Fundamentals"
+slug: browser-fundamentals-index
+phase: 0
+phaseTitle: "Browser Fundamentals"
+order: 0
+duration: "10 min"
+difficulty: beginner
+objectives:
+  - "Understand the Phase 0 roadmap"
+  - "Know how browser internals connect to frontend engineering"
+  - "Identify final phase project expectations"
+interactive: dom-viewer
+hints:
+  - "Think of this as your systems map for everything that follows."
+  - "Each lesson explains one stage in the browser pipeline."
+challenge: |
+  Read all lesson titles and answer:
+  1. Which lesson introduces DNS?
+  2. Which lesson explains event loop behavior?
+  3. Which lesson is the phase project?
+solution: |
+  1. DNS is covered in `03-dns.mdx`.
+  2. Event loop behavior is covered in `11-event-loop.mdx`.
+  3. The phase project is `13-phase-project.mdx`.
+
+  This phase builds a browser-systems mental model from network to runtime.
+nextLesson: what-is-the-web
+quiz:
+  - question: "What is the main goal of Phase 0?"
+    options:
+      - "Learn React hooks"
+      - "Understand browser internals that power frontend behavior"
+      - "Deploy to production"
+      - "Write backend APIs"
+    correct: 1
+    explanation: "Phase 0 establishes browser fundamentals needed for all later phases."
+  - question: "Which lesson appears last in this phase?"
+    options:
+      - "dns"
+      - "event-loop"
+      - "phase-project"
+      - "cssom"
+    correct: 2
+    explanation: "The phase project is the integration checkpoint at the end."
+---
+
+## Introduction
+
+This phase is about how browsers actually work under the hood. Without this model, frontend bugs look random.
+
+## Theory
+
+You will move from network fundamentals to rendering and runtime:
+
+1. Web and HTTP foundations
+2. DNS and resource lookup
+3. Rendering pipeline internals
+4. DOM and JavaScript runtime
+5. Event loop and storage
+
+## Interactive Demo
+
+Open DevTools and quickly inspect Network, Elements, and Console panels. These are your main debugging surfaces for this phase.
+
+## Summary
+
+You now have the roadmap and expected outcomes for Browser Fundamentals.
+
+## Next Lesson
+
+Continue to `what-is-the-web`.

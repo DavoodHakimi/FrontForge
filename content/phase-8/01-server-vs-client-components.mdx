@@ -1,0 +1,48 @@
+---
+title: "Server vs Client Components"
+slug: server-vs-client-components
+phase: 8
+phaseTitle: "Advanced Next.js"
+order: 1
+duration: "22 min"
+difficulty: intermediate
+objectives:
+  - "Differentiate server and client runtime responsibilities"
+  - "Place data loading and interactivity correctly"
+  - "Minimize client bundle overhead"
+interactive: react-render
+hints:
+  - "Default to server components unless browser-only behavior is needed."
+  - "Keep client boundaries small and intentional."
+challenge: |
+  Audit one route and classify each major component as server or client with a short reason.
+solution: |
+  Server for data and static composition, client for stateful interaction and browser APIs.
+  This split improves performance and architecture clarity.
+nextLesson: the-use-client-directive
+quiz:
+  - question: "Best default in App Router is:"
+    options: ["Client components everywhere", "Server components by default", "No component boundaries", "Only route handlers"]
+    correct: 1
+    explanation: "Server-first keeps client JS smaller and data access straightforward."
+---
+
+## Introduction
+
+Runtime boundaries are one of the most important design choices in modern Next.js.
+
+## Theory
+
+Server components handle data and composition; client components handle browser interactivity.
+
+## Interactive Demo
+
+Mark one page tree by runtime and inspect where hooks/browser APIs require client mode.
+
+## Summary
+
+You can now reason about server/client boundaries in App Router.
+
+## Next Lesson
+
+Continue to `the-use-client-directive`.

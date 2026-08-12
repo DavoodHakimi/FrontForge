@@ -1,0 +1,47 @@
+---
+title: "Rendering Lists and Keys"
+slug: rendering-lists-and-keys
+phase: 5
+phaseTitle: "React"
+order: 8
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Render arrays with map"
+  - "Use stable keys correctly"
+  - "Avoid key-related UI bugs"
+interactive: react-render
+hints:
+  - "Keys should be stable and unique among siblings."
+  - "Prefer IDs over array index for mutable lists."
+challenge: |
+  Render a lesson list with add/remove actions and stable keys.
+solution: |
+  Map list items to components with persistent IDs as keys, ensuring predictable list reconciliation.
+nextLesson: controlled-forms
+quiz:
+  - question: "Best key choice for editable lists is usually:"
+    options: ["Array index", "Random value each render", "Stable unique ID", "Item title length"]
+    correct: 2
+    explanation: "Stable IDs preserve correct element identity across updates."
+---
+
+## Introduction
+
+List rendering is central to most frontend interfaces.
+
+## Theory
+
+React keys help reconcile list changes correctly; poor keys cause subtle UI bugs.
+
+## Interactive Demo
+
+Reorder list items and compare behavior with index keys vs stable IDs.
+
+## Summary
+
+You can now render dynamic lists safely with proper key strategy.
+
+## Next Lesson
+
+Continue to `controlled-forms`.

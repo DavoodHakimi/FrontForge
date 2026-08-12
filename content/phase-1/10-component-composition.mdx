@@ -1,0 +1,71 @@
+---
+title: "Component Composition"
+slug: component-composition
+phase: 1
+phaseTitle: "Next.js Fundamentals"
+order: 10
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Compose small components into larger UI sections"
+  - "Use children and slots intentionally"
+  - "Keep data flow clear across composed structures"
+interactive: react-render
+hints:
+  - "Prefer composition over large monolithic components."
+  - "Pass data down; lift state only when necessary."
+challenge: |
+  Build a `LessonPanel` component composed of:
+  - `LessonHeader`
+  - `LessonMeta`
+  - `LessonActions`
+
+  Ensure each child component has one clear responsibility.
+solution: |
+  Compose focused children into a parent wrapper and pass only needed props.
+  This improves readability and testability while preserving flexibility.
+nextLesson: static-assets-and-public-folder
+quiz:
+  - question: "What is composition mainly about?"
+    options:
+      - "Writing everything in one component"
+      - "Combining smaller focused components into larger UI"
+      - "Avoiding prop usage"
+      - "Replacing layouts"
+    correct: 1
+    explanation: "Composition keeps components focused and reusable."
+  - question: "Which is a common anti-pattern composition avoids?"
+    options:
+      - "Overly large god components"
+      - "Using semantic HTML"
+      - "Using TypeScript interfaces"
+      - "Creating reusable buttons"
+    correct: 0
+    explanation: "Large multi-responsibility components are harder to maintain."
+---
+
+## Introduction
+
+Composition is the scaling strategy for component systems. It keeps complexity local and boundaries explicit.
+
+## Theory
+
+Use parent components for orchestration and child components for focused rendering concerns.
+
+Pattern:
+
+- parent receives data
+- parent decides structure
+- children render targeted parts
+
+## Interactive Demo
+
+Refactor one medium component into 3 subcomponents and compare readability.
+
+## Summary
+
+You can now structure UI as composable units instead of one-off blocks.
+
+## Next Lesson
+
+Continue to `static-assets-and-public-folder`.

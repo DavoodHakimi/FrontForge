@@ -1,0 +1,64 @@
+---
+title: "Display and Positioning"
+slug: display-and-positioning
+phase: 2
+phaseTitle: "Tailwind & Layout"
+order: 3
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Understand block, inline, inline-block, and hidden behavior"
+  - "Use relative, absolute, and fixed positioning"
+  - "Avoid common overlay and stacking mistakes"
+interactive: box-model
+hints:
+  - "Absolute positioning needs a positioned ancestor."
+  - "Start with normal flow; position only where needed."
+challenge: |
+  Build a card with a top-right status badge:
+  - card in normal flow
+  - badge absolutely positioned
+
+  Ensure badge remains correctly anchored during resize.
+solution: |
+  Set card container `relative` and badge `absolute top-... right-...`.
+  This keeps overlay positioning stable without breaking document flow.
+nextLesson: flexbox
+quiz:
+  - question: "Absolute children are positioned relative to which ancestor?"
+    options:
+      - "Nearest positioned ancestor"
+      - "Always viewport"
+      - "Nearest text node"
+      - "Root only"
+    correct: 0
+    explanation: "A non-static positioned ancestor defines the containing block."
+  - question: "Which display type starts on a new line by default?"
+    options:
+      - "inline"
+      - "block"
+      - "inline-flex"
+      - "none"
+    correct: 1
+    explanation: "Block elements participate as full-width line blocks by default."
+---
+
+## Introduction
+
+Display and positioning are foundational controls for page flow and overlays.
+
+## Theory
+
+Use normal document flow by default. Layer positioning on top only for badges, floating actions, and fixed chrome.
+
+## Interactive Demo
+
+Toggle positioning modes and inspect how element coordinates and flow impact change.
+
+## Summary
+
+You can now choose display and positioning modes deliberately.
+
+## Next Lesson
+
+Continue to `flexbox`.

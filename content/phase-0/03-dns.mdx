@@ -1,0 +1,70 @@
+---
+title: "DNS"
+slug: dns
+phase: 0
+phaseTitle: "Browser Fundamentals"
+order: 3
+duration: "15 min"
+difficulty: beginner
+objectives:
+  - "Explain domain-to-IP resolution"
+  - "Understand recursive lookup at a high level"
+  - "Recognize DNS-related latency symptoms"
+interactive: dom-viewer
+hints:
+  - "DNS is a lookup system, not transport or HTTP itself."
+  - "DNS delays appear before first byte from origin."
+challenge: |
+  For a website you use often, identify:
+  1. Domain name
+  2. Resolved IP (from tools or browser diagnostics)
+  3. Why DNS caching improves repeat navigation speed
+solution: |
+  DNS resolves human-readable domain names to routable IP addresses.
+  Caches at OS/browser/resolver levels reduce repeated lookup latency.
+
+  Symptom: high DNS time inflates overall request startup time.
+nextLesson: browser-rendering-pipeline
+quiz:
+  - question: "What is DNS primarily responsible for?"
+    options:
+      - "Encrypting HTTP payloads"
+      - "Converting domain names to IP addresses"
+      - "Rendering HTML"
+      - "Scheduling JavaScript tasks"
+    correct: 1
+    explanation: "DNS is the naming system that resolves domains to network addresses."
+  - question: "Which is true about DNS caching?"
+    options:
+      - "It increases lookup work"
+      - "It can reduce subsequent lookup latency"
+      - "It replaces HTTP headers"
+      - "It disables TLS"
+    correct: 1
+    explanation: "Cached answers avoid full recursive lookups each time."
+---
+
+## Introduction
+
+DNS is often invisible until it is slow or broken. Understanding it helps explain "site feels slow before anything loads."
+
+## Theory
+
+Lookup chain (simplified):
+
+1. local/browser cache
+2. recursive resolver
+3. root -> TLD -> authoritative servers
+4. IP answer returned with TTL
+
+## Interactive Demo
+
+Inspect request timing and locate where DNS appears in startup timing data.
+
+## Summary
+
+You can now separate DNS problems from HTTP and rendering problems.
+
+## Next Lesson
+
+Continue to `browser-rendering-pipeline`.

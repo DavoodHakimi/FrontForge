@@ -1,0 +1,67 @@
+---
+title: "HTML Parser"
+slug: html-parser
+phase: 0
+phaseTitle: "Browser Fundamentals"
+order: 5
+duration: "18 min"
+difficulty: beginner
+objectives:
+  - "Understand how HTML tokens become DOM nodes"
+  - "Know when parsing is blocked by scripts"
+  - "Use script placement and defer intentionally"
+interactive: dom-viewer
+hints:
+  - "Classic scripts block parser execution."
+  - "`defer` scripts wait until document parsing completes."
+challenge: |
+  Create a page with:
+  1. One script in head without defer
+  2. One script in head with defer
+  3. One script before closing body
+
+  Compare which script can reliably access a body element.
+solution: |
+  Parser-blocking script in head runs immediately and may miss later DOM nodes.
+  Deferred script and end-of-body script run after relevant markup is parsed.
+
+  Rule: choose script strategy based on required DOM availability.
+nextLesson: cssom
+quiz:
+  - question: "What commonly happens when a classic script tag appears in head?"
+    options:
+      - "Parser pauses to execute it"
+      - "Parser ignores it"
+      - "It becomes CSSOM"
+      - "It runs after paint always"
+    correct: 0
+    explanation: "Traditional scripts block parser progress while executing."
+  - question: "What is `defer` useful for?"
+    options:
+      - "Disabling JavaScript"
+      - "Delaying script until after HTML parsing"
+      - "Changing DNS behavior"
+      - "Inlining CSS"
+    correct: 1
+    explanation: "Deferred scripts run after parse completion in document order."
+---
+
+## Introduction
+
+Parser behavior explains many "works sometimes" DOM bugs and startup performance problems.
+
+## Theory
+
+HTML parser tokenizes markup into DOM nodes while streaming input. Script tags can alter this flow depending on attributes.
+
+## Interactive Demo
+
+Log DOM selection results from each script position and compare outcomes.
+
+## Summary
+
+You can now reason about DOM availability based on parser execution order.
+
+## Next Lesson
+
+Continue to `cssom`.

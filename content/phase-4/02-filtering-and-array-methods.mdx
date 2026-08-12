@@ -1,0 +1,47 @@
+---
+title: "Filtering and Array Methods"
+slug: filtering-and-array-methods
+phase: 4
+phaseTitle: "JavaScript by Features"
+order: 2
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Use filter/map/find effectively"
+  - "Chain array transforms safely"
+  - "Keep transformation logic readable"
+interactive: dom-viewer
+hints:
+  - "Use small named predicates for clarity."
+  - "Avoid deeply nested inline callbacks."
+challenge: |
+  Filter lessons by difficulty and map results into lightweight card view models.
+solution: |
+  Use `filter` with a predicate and `map` for projection to display data shape.
+nextLesson: sorting-and-comparing-data
+quiz:
+  - question: "Which method transforms each array item into a new value?"
+    options: ["filter", "map", "find", "some"]
+    correct: 1
+    explanation: "`map` projects each element to another representation."
+---
+
+## Introduction
+
+Most UI data work is list transformation. Mastering core array methods is essential.
+
+## Theory
+
+Use distinct stages: filter selection, map projection, optional find lookup.
+
+## Interactive Demo
+
+Implement one transformation pipeline, then split it into named helper functions.
+
+## Summary
+
+You can now build readable data transformation pipelines for UI features.
+
+## Next Lesson
+
+Continue to `sorting-and-comparing-data`.

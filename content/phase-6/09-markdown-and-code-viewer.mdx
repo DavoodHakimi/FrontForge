@@ -1,0 +1,48 @@
+---
+title: "Markdown and Code Viewer"
+slug: markdown-and-code-viewer
+phase: 6
+phaseTitle: "Real Components"
+order: 9
+duration: "22 min"
+difficulty: intermediate
+objectives:
+  - "Render markdown content safely"
+  - "Display code blocks with readable formatting"
+  - "Build a viewer suited for technical lessons"
+interactive: dom-viewer
+hints:
+  - "Treat markdown as content layer, not raw HTML injection."
+  - "Code blocks need spacing, scrolling, and contrast clarity."
+challenge: |
+  Build a markdown lesson viewer with headings, lists, and fenced code blocks.
+  Ensure code blocks are readable on mobile and desktop.
+solution: |
+  Use markdown rendering pipeline and code block styling that supports overflow handling and syntax readability.
+nextLesson: loading-skeletons-and-empty-states
+quiz:
+  - question: "A code viewer should prioritize:"
+    options: ["Random colors", "Readability and overflow handling", "No spacing", "Hidden line breaks"]
+    correct: 1
+    explanation: "Technical content depends on legible and predictable code presentation."
+---
+
+## Introduction
+
+Technical learning interfaces require excellent markdown and code readability.
+
+## Theory
+
+Separate content rendering from visual framing to keep the viewer reusable.
+
+## Interactive Demo
+
+Render one markdown sample with long code lines and verify scrolling and spacing behavior.
+
+## Summary
+
+You can now build robust markdown and code presentation components.
+
+## Next Lesson
+
+Continue to `loading-skeletons-and-empty-states`.

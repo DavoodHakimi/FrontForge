@@ -1,0 +1,64 @@
+---
+title: "Building Reusable UI Sections"
+slug: building-reusable-ui-sections
+phase: 2
+phaseTitle: "Tailwind & Layout"
+order: 11
+duration: "22 min"
+difficulty: beginner
+objectives:
+  - "Combine layout and styling rules into reusable sections"
+  - "Extract section-level primitives for consistency"
+  - "Balance flexibility with maintainable defaults"
+interactive: react-render
+hints:
+  - "Start with repeated patterns across pages."
+  - "Extract only when API and naming are clear."
+challenge: |
+  Extract two reusable sections:
+  - `SectionHeader`
+  - `StatsGrid`
+
+  Use them in at least two routes.
+solution: |
+  Create section components with clear props and stable style defaults.
+  Reuse them across pages to reduce duplication and enforce visual consistency.
+nextLesson: introduction-to-shadcn-ui
+quiz:
+  - question: "When should a UI section be extracted?"
+    options:
+      - "Immediately for every markup block"
+      - "When pattern repeats with clear shared responsibility"
+      - "Never"
+      - "Only for buttons"
+    correct: 1
+    explanation: "Extraction should follow repeated use and clear abstraction boundaries."
+  - question: "What is a good reusable section API trait?"
+    options:
+      - "Implicit global dependencies"
+      - "Explicit props and predictable defaults"
+      - "Random class overrides"
+      - "No naming convention"
+    correct: 1
+    explanation: "Clear contracts reduce coupling and regression risk."
+---
+
+## Introduction
+
+Reusable sections are where styling systems become scalable UI architecture.
+
+## Theory
+
+Section-level reuse captures layout, spacing, and typography patterns in one place while still allowing composition.
+
+## Interactive Demo
+
+Refactor duplicated page blocks into shared section components and compare file complexity before/after.
+
+## Summary
+
+You can now create reusable UI sections that maintain consistent visual quality.
+
+## Next Lesson
+
+Continue to `introduction-to-shadcn-ui`.

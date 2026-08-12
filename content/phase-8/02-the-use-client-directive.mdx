@@ -1,0 +1,47 @@
+---
+title: "The use client Directive"
+slug: the-use-client-directive
+phase: 8
+phaseTitle: "Advanced Next.js"
+order: 2
+duration: "18 min"
+difficulty: intermediate
+objectives:
+  - "Understand what `use client` changes"
+  - "Apply client boundaries precisely"
+  - "Avoid accidental client overreach"
+interactive: react-render
+hints:
+  - "`use client` affects the module boundary, not one function."
+  - "Add it only where hooks/events/browser APIs are needed."
+challenge: |
+  Refactor one over-clientized page by moving non-interactive sections back to server components.
+solution: |
+  Keep top-level composition server-side and isolate small client islands for interactivity.
+nextLesson: data-fetching-patterns
+quiz:
+  - question: "What is a common mistake with `use client`?"
+    options: ["Using it for interactive widgets", "Applying it to large trees unnecessarily", "Using hooks in client files", "Using Link components"]
+    correct: 1
+    explanation: "Over-broad client boundaries increase JS shipped to browser."
+---
+
+## Introduction
+
+`use client` is powerful but should be used surgically.
+
+## Theory
+
+The directive changes runtime for that module and its imports, so scope it carefully.
+
+## Interactive Demo
+
+Move one UI interaction into a small client component and keep surrounding layout server-rendered.
+
+## Summary
+
+You can now apply `use client` with better architectural precision.
+
+## Next Lesson
+
+Continue to `data-fetching-patterns`.

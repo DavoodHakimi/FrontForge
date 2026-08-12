@@ -1,0 +1,47 @@
+---
+title: "Error Boundaries"
+slug: error-boundaries
+phase: 7
+phaseTitle: "Advanced React"
+order: 10
+duration: "20 min"
+difficulty: intermediate
+objectives:
+  - "Handle render-time component errors safely"
+  - "Provide fallback UI for crashed subtrees"
+  - "Limit failure blast radius"
+interactive: react-render
+hints:
+  - "Error boundaries catch rendering errors in child trees."
+  - "Design user-friendly fallback plus recovery action."
+challenge: |
+  Add an error boundary around a lesson panel and show a retry/fallback state when an injected error occurs.
+solution: |
+  Wrap risky subtree with boundary component and provide fallback UI that preserves rest of app usability.
+nextLesson: accessibility-in-react
+quiz:
+  - question: "Error boundaries are primarily used to:"
+    options: ["Catch all async errors automatically", "Prevent full app crash from subtree render errors", "Optimize rendering speed", "Replace logging"]
+    correct: 1
+    explanation: "Boundaries isolate render failures and allow graceful fallback."
+---
+
+## Introduction
+
+Production UIs should degrade gracefully under component failures.
+
+## Theory
+
+Error boundaries isolate failures so unaffected areas remain functional.
+
+## Interactive Demo
+
+Throw a controlled rendering error and verify fallback isolation behavior.
+
+## Summary
+
+You can now implement resilient UI error handling boundaries.
+
+## Next Lesson
+
+Continue to `accessibility-in-react`.

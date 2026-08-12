@@ -1,0 +1,50 @@
+---
+title: "Sorting and Comparing Data"
+slug: sorting-and-comparing-data
+phase: 4
+phaseTitle: "JavaScript by Features"
+order: 3
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Sort strings and numbers with compare functions"
+  - "Keep sort behavior deterministic"
+  - "Avoid mutating source arrays unintentionally"
+interactive: dom-viewer
+hints:
+  - "Clone before sorting when source order must be preserved."
+  - "Comparator should return negative/zero/positive consistently."
+challenge: |
+  Add sorting options to lesson list:
+  - title ascending
+  - duration ascending
+  - difficulty priority
+solution: |
+  Use copied arrays and comparator functions for each option. Keep comparator logic isolated and testable.
+nextLesson: building-a-flashcard-system
+quiz:
+  - question: "Why clone before sort in many UI cases?"
+    options: ["To increase memory usage", "To avoid mutating source state", "To speed network", "To remove comparator"]
+    correct: 1
+    explanation: "`sort` mutates arrays, which can cause state bugs if source is reused."
+---
+
+## Introduction
+
+Sorting affects both correctness and user trust. Unstable sort logic creates confusing UI behavior.
+
+## Theory
+
+Define explicit comparator rules and preserve source data immutability where required.
+
+## Interactive Demo
+
+Switch among sort options rapidly and verify predictable ordering each time.
+
+## Summary
+
+You can now implement stable, understandable sorting behavior.
+
+## Next Lesson
+
+Continue to `building-a-flashcard-system`.

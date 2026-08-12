@@ -1,0 +1,63 @@
+---
+title: "Dark Mode with next-themes"
+slug: dark-mode-with-next-themes
+phase: 2
+phaseTitle: "Tailwind & Layout"
+order: 10
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Understand how next-themes controls theme state"
+  - "Implement reliable light/dark toggling"
+  - "Preserve readability and contrast across themes"
+interactive: responsive-viewer
+hints:
+  - "Theme provider should wrap app at layout level."
+  - "Use semantic tokens so components adapt automatically."
+challenge: |
+  Implement a theme toggle in navbar and verify:
+  - state persists across reload
+  - key pages remain readable in both themes
+  - no flash of mismatched theme on load
+solution: |
+  Use next-themes provider + toggle component.
+  Keep component colors token-based so both themes remain consistent.
+nextLesson: building-reusable-ui-sections
+quiz:
+  - question: "What does next-themes primarily manage?"
+    options:
+      - "Routing"
+      - "Theme preference and switching"
+      - "HTTP cache headers"
+      - "Markdown parsing"
+    correct: 1
+    explanation: "It provides client-side theme state and switching behavior."
+  - question: "Why are semantic tokens important for dark mode?"
+    options:
+      - "They remove all CSS"
+      - "They let styles adapt without rewriting every component"
+      - "They disable hover states"
+      - "They fix event loop issues"
+    correct: 1
+    explanation: "Token-driven components transition between themes with minimal code churn."
+---
+
+## Introduction
+
+Dark mode is a user experience feature, not just a color inversion trick.
+
+## Theory
+
+Reliable dark mode requires provider state, persistent preference, and token-based styling.
+
+## Interactive Demo
+
+Toggle themes repeatedly on multiple routes and verify contrast, borders, and muted text remain readable.
+
+## Summary
+
+You can now implement theme toggling that remains visually stable.
+
+## Next Lesson
+
+Continue to `building-reusable-ui-sections`.

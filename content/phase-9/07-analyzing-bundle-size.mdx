@@ -1,0 +1,48 @@
+---
+title: "Analyzing Bundle Size"
+slug: analyzing-bundle-size
+phase: 9
+phaseTitle: "Polish & Deployment"
+order: 7
+duration: "20 min"
+difficulty: intermediate
+objectives:
+  - "Inspect bundle composition and weight"
+  - "Find oversized dependencies or duplicated code"
+  - "Apply targeted bundle reduction tactics"
+interactive: react-render
+hints:
+  - "Not all KB are equal; focus on critical-path JS first."
+  - "Large libraries may need lazy loading or replacement."
+challenge: |
+  Run a bundle analysis and identify top 3 contributors to client JS.
+  Propose one reduction strategy for each.
+solution: |
+  Analyze build output, prioritize high-impact modules, and apply code splitting or dependency trimming where appropriate.
+nextLesson: lighthouse-audit
+quiz:
+  - question: "Bundle analysis helps answer:"
+    options: ["DNS TTL", "What is shipped to client and why", "Database index usage", "Server CPU temperature"]
+    correct: 1
+    explanation: "It reveals client payload composition and optimization opportunities."
+---
+
+## Introduction
+
+Bundle size directly affects startup performance and device compatibility.
+
+## Theory
+
+Understand what ships to browser and reduce unnecessary code in critical paths.
+
+## Interactive Demo
+
+Inspect one heavy chunk and trace which import path causes it.
+
+## Summary
+
+You can now run bundle analysis and prioritize reduction work.
+
+## Next Lesson
+
+Continue to `lighthouse-audit`.

@@ -1,0 +1,47 @@
+---
+title: "Deploying to Vercel"
+slug: deploying-to-vercel
+phase: 9
+phaseTitle: "Polish & Deployment"
+order: 10
+duration: "20 min"
+difficulty: intermediate
+objectives:
+  - "Understand deployment flow for Next.js on Vercel"
+  - "Configure environment and build checks safely"
+  - "Verify deployment health after release"
+interactive: routing-visualizer
+hints:
+  - "Treat deployment as a repeatable pipeline, not a one-off button click."
+  - "Verify production URL behavior after each deploy."
+challenge: |
+  Deploy current app to Vercel and run a smoke test checklist on key routes.
+solution: |
+  Ensure build passes, environment is configured, and post-deploy checks confirm routing, metadata, and interactive components.
+nextLesson: production-checklist
+quiz:
+  - question: "Post-deployment smoke tests should verify:"
+    options: ["Only homepage title", "Critical routes and interactions", "Just package.json", "Git commit count"]
+    correct: 1
+    explanation: "Production confidence requires route and feature validation."
+---
+
+## Introduction
+
+Deployment is part of product engineering, not the end of coding.
+
+## Theory
+
+Reliable delivery needs build hygiene, environment clarity, and post-release verification.
+
+## Interactive Demo
+
+Run one deployment checklist and capture release notes with test outcomes.
+
+## Summary
+
+You can now deploy and validate a Next.js app on Vercel responsibly.
+
+## Next Lesson
+
+Continue to `production-checklist`.

@@ -1,0 +1,68 @@
+---
+title: "Render Tree"
+slug: render-tree
+phase: 0
+phaseTitle: "Browser Fundamentals"
+order: 7
+duration: "15 min"
+difficulty: beginner
+objectives:
+  - "Understand how visible nodes are selected for rendering"
+  - "Differentiate DOM tree and render tree"
+  - "Recognize effects of display and visibility rules"
+interactive: box-model
+hints:
+  - "Not every DOM node appears in the render tree."
+  - "`display: none` removes element from render tree participation."
+challenge: |
+  Create three elements:
+  - normal element
+  - `display: none` element
+  - `visibility: hidden` element
+
+  Explain which ones take layout space and which ones are painted.
+solution: |
+  - Normal: in layout, painted
+  - `display: none`: excluded from render tree and layout
+  - `visibility: hidden`: included in layout, not visually painted
+
+  This distinction helps debug spacing and "invisible but occupying space" issues.
+nextLesson: layout-paint-composite
+quiz:
+  - question: "Which element is excluded from render tree?"
+    options:
+      - "`visibility: hidden`"
+      - "`display: none`"
+      - "`opacity: 0`"
+      - "`position: absolute`"
+    correct: 1
+    explanation: "`display: none` removes element from layout and render tree."
+  - question: "What best describes render tree?"
+    options:
+      - "All DOM nodes exactly"
+      - "Visible/renderable nodes with computed styles"
+      - "Only JavaScript variables"
+      - "Only images"
+    correct: 1
+    explanation: "Render tree is a styled subset used for painting."
+---
+
+## Introduction
+
+DOM and render tree are related but not identical. This distinction explains many layout surprises.
+
+## Theory
+
+Render tree includes only nodes that contribute to visual output, each paired with computed style data.
+
+## Interactive Demo
+
+Toggle display/visibility/opacity values and note differences in spacing and interaction behavior.
+
+## Summary
+
+You now know how render participation differs from mere DOM existence.
+
+## Next Lesson
+
+Continue to `layout-paint-composite`.

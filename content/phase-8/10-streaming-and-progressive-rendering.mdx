@@ -1,0 +1,47 @@
+---
+title: "Streaming and Progressive Rendering"
+slug: streaming-and-progressive-rendering
+phase: 8
+phaseTitle: "Advanced Next.js"
+order: 10
+duration: "22 min"
+difficulty: intermediate
+objectives:
+  - "Understand streaming response benefits"
+  - "Design progressive UI reveal patterns"
+  - "Combine Suspense and streaming effectively"
+interactive: react-render
+hints:
+  - "Stream stable shell first, slower sections later."
+  - "Use clear fallbacks that preserve context."
+challenge: |
+  Create a page that streams headline and navigation first, then progressively reveals heavy lesson analytics panel.
+solution: |
+  Split fast and slow segments with suspense boundaries to deliver fast first paint and staged content readiness.
+nextLesson: server-actions-introduction
+quiz:
+  - question: "Streaming improves UX by:"
+    options: ["Waiting for everything before render", "Sending ready parts earlier", "Disabling caching", "Forcing client rendering"]
+    correct: 1
+    explanation: "Progressive delivery reduces time-to-usable-content."
+---
+
+## Introduction
+
+Streaming helps avoid all-or-nothing page waits.
+
+## Theory
+
+Segment pages by readiness and deliver usable UI incrementally.
+
+## Interactive Demo
+
+Compare a blocked full response against progressive streaming behavior.
+
+## Summary
+
+You can now design progressive rendering workflows in Next.js.
+
+## Next Lesson
+
+Continue to `server-actions-introduction`.

@@ -1,0 +1,47 @@
+---
+title: "Custom Hooks"
+slug: custom-hooks
+phase: 7
+phaseTitle: "Advanced React"
+order: 3
+duration: "22 min"
+difficulty: intermediate
+objectives:
+  - "Extract reusable stateful logic"
+  - "Design stable hook APIs"
+  - "Avoid duplicated effect and state code"
+interactive: react-render
+hints:
+  - "Hooks should return a clear contract."
+  - "Name hooks by behavior, not implementation."
+challenge: |
+  Extract a `useLessonSearch` hook from repeated search/filter UI logic.
+solution: |
+  Move query state and derived filtering into a custom hook and return `{ query, setQuery, results }`.
+nextLesson: context-api
+quiz:
+  - question: "Custom hooks are primarily for:"
+    options: ["Styling themes", "Reusing stateful logic", "Replacing components", "Building routes"]
+    correct: 1
+    explanation: "Hooks package reusable behavior while preserving React patterns."
+---
+
+## Introduction
+
+Custom hooks keep complex logic reusable and testable without component duplication.
+
+## Theory
+
+Extract behavior when multiple components share the same state/effect patterns.
+
+## Interactive Demo
+
+Refactor one repeated logic block into a custom hook and compare component simplicity.
+
+## Summary
+
+You can now build and apply custom hooks effectively.
+
+## Next Lesson
+
+Continue to `context-api`.

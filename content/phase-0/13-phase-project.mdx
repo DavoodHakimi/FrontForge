@@ -1,0 +1,87 @@
+---
+title: "Phase 0 Project: Browser Debugging Lab"
+slug: phase-project
+phase: 0
+phaseTitle: "Browser Fundamentals"
+order: 13
+duration: "35 min"
+difficulty: beginner
+objectives:
+  - "Integrate networking, rendering, DOM, runtime, and storage concepts"
+  - "Debug a broken page with a stage-by-stage method"
+  - "Document root cause and fix rationale"
+interactive: event-loop
+hints:
+  - "Always debug in order: network -> parser/render -> runtime/events -> storage."
+  - "Do not patch blindly; identify first failing stage."
+challenge: |
+  You are given a page with these symptoms:
+  - missing styles on first load
+  - null DOM selection in startup script
+  - unexpected callback log order
+  - progress not persisting after reload
+
+  Produce a debugging report that includes:
+  1. Root cause per symptom
+  2. Exact fix per cause
+  3. Which browser stage each issue belongs to
+
+  Then implement fixes and verify behavior.
+solution: |
+  Example mapping:
+  - missing styles -> late/blocked CSS affecting CSSOM and first render
+  - null selection -> parser timing/script placement issue
+  - callback order confusion -> microtask vs macrotask misunderstanding
+  - non-persistent progress -> LocalStorage serialization/read path issue
+
+  Method:
+  1. Confirm requests and status in Network
+  2. Inspect script/CSS ordering and DOM availability
+  3. Reproduce event-loop order in Console
+  4. Verify LocalStorage reads/writes in Application tab
+
+  This method is reusable for real frontend incident debugging.
+nextLesson: nextjs-fundamentals-index
+quiz:
+  - question: "What is the best first step when page behavior is broken?"
+    options:
+      - "Randomly modify styles"
+      - "Check network and identify first failing stage"
+      - "Rewrite all components"
+      - "Delete LocalStorage"
+    correct: 1
+    explanation: "Stage-first debugging prevents guesswork and narrows root cause quickly."
+  - question: "Which sequence is strongest for browser debugging?"
+    options:
+      - "DOM -> DNS -> metadata"
+      - "network -> render/parser -> runtime -> storage"
+      - "storage -> CSS -> DNS"
+      - "routing -> deployment -> CDN"
+    correct: 1
+    explanation: "This mirrors execution flow and keeps diagnosis systematic."
+---
+
+## Introduction
+
+This project validates whether you can connect isolated browser concepts into one practical debugging workflow.
+
+## Theory
+
+Strong frontend debugging is systems thinking:
+
+- identify stage
+- confirm evidence
+- apply minimal fix
+- re-verify behavior
+
+## Interactive Demo
+
+Use Network, Elements, Console, and Application tabs as a fixed investigation pipeline.
+
+## Summary
+
+You can now diagnose browser-level issues from request start to client persistence.
+
+## Next Lesson
+
+Phase 0 is complete. Continue to `nextjs-fundamentals-index` in Phase 1.

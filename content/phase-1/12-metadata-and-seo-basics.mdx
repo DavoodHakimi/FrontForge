@@ -1,0 +1,69 @@
+---
+title: "Metadata and SEO Basics"
+slug: metadata-and-seo-basics
+phase: 1
+phaseTitle: "Next.js Fundamentals"
+order: 12
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Set page title and description using Next.js metadata APIs"
+  - "Understand basic SEO and share-preview impact"
+  - "Apply route-level metadata conventions"
+interactive: dom-viewer
+hints:
+  - "Metadata should match page intent and user search phrasing."
+  - "Set metadata close to the route when possible."
+challenge: |
+  Add metadata for a lesson page:
+  - title
+  - description
+
+  Then verify rendered head tags in browser DevTools.
+solution: |
+  Use route metadata export and confirm head output includes correct title and description.
+  Good metadata improves clarity in search snippets and link previews.
+nextLesson: phase-project
+quiz:
+  - question: "Which metadata fields are most basic and important per page?"
+    options:
+      - "title and description"
+      - "font and border"
+      - "width and height"
+      - "state and reducer"
+    correct: 0
+    explanation: "Title and description are foundational SEO/share fields."
+  - question: "Where should metadata usually be configured in App Router?"
+    options:
+      - "Inside random client components"
+      - "At route/layout level using metadata APIs"
+      - "Only in package.json"
+      - "Only in README"
+    correct: 1
+    explanation: "Route/layout metadata keeps intent close to route behavior."
+---
+
+## Introduction
+
+Metadata is part of product quality, not just marketing. It affects discoverability and how links appear when shared.
+
+## Theory
+
+At minimum, each major route should expose:
+
+- clear title
+- accurate description
+
+Keep metadata concise, route-specific, and truthful to page content.
+
+## Interactive Demo
+
+Set metadata, refresh the page, and inspect generated head tags.
+
+## Summary
+
+You can now configure baseline metadata for route quality and SEO clarity.
+
+## Next Lesson
+
+Continue to `phase-project`.

@@ -1,0 +1,47 @@
+---
+title: "Common TypeScript Patterns"
+slug: common-typescript-patterns
+phase: 3
+phaseTitle: "TypeScript"
+order: 11
+duration: "20 min"
+difficulty: intermediate
+objectives:
+  - "Apply practical TS patterns used in app code"
+  - "Use discriminated unions for state"
+  - "Use typed records/maps for lookups"
+interactive: react-render
+hints:
+  - "Favor simple expressive patterns over advanced type gymnastics."
+  - "Model state transitions explicitly."
+challenge: |
+  Refactor one UI state object into a discriminated union and one lookup into a typed record.
+solution: |
+  Explicit state variants and typed maps improve safety and readability under change.
+nextLesson: debugging-typescript-errors
+quiz:
+  - question: "A practical TS pattern for async UI state is:"
+    options: ["Single optional any", "Discriminated union", "Implicit globals", "Enum-only approach"]
+    correct: 1
+    explanation: "Discriminated unions encode state branches cleanly."
+---
+
+## Introduction
+
+Patterns turn isolated type features into maintainable architecture.
+
+## Theory
+
+Use recurring patterns that make intent obvious to future maintainers.
+
+## Interactive Demo
+
+Compare readability before and after applying one pattern to live code.
+
+## Summary
+
+You can now apply high-value TS patterns in practical frontend code.
+
+## Next Lesson
+
+Continue to `debugging-typescript-errors`.

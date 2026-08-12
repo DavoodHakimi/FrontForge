@@ -1,0 +1,48 @@
+---
+title: "Building a Search Bar"
+slug: building-a-search-bar
+phase: 4
+phaseTitle: "JavaScript by Features"
+order: 1
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Build controlled text input logic"
+  - "Implement case-insensitive text matching"
+  - "Render filtered results in real time"
+interactive: dom-viewer
+hints:
+  - "Normalize both query and source strings."
+  - "Start with exact includes matching."
+challenge: |
+  Build a search bar that filters lesson titles as the user types.
+  Include an empty state when no results match.
+solution: |
+  Store query state, normalize input with lowercase, filter source list with `includes`, and render conditional empty state.
+nextLesson: filtering-and-array-methods
+quiz:
+  - question: "Which array method is most common for search result lists?"
+    options: ["map", "filter", "reduce", "every"]
+    correct: 1
+    explanation: "`filter` keeps only items that match criteria."
+---
+
+## Introduction
+
+Search is a high-value micro-feature that exercises core input and list logic.
+
+## Theory
+
+Input state + normalization + filtering + conditional render is the core pattern.
+
+## Interactive Demo
+
+Test with uppercase and lowercase queries to verify case-insensitive behavior.
+
+## Summary
+
+You can now build a basic real-time search experience.
+
+## Next Lesson
+
+Continue to `filtering-and-array-methods`.

@@ -1,0 +1,65 @@
+---
+title: "Colors and Theme System"
+slug: colors-and-theme-system
+phase: 2
+phaseTitle: "Tailwind & Layout"
+order: 9
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Use semantic color tokens instead of hardcoded values"
+  - "Create consistent visual hierarchy through color"
+  - "Prepare for light/dark theme support"
+interactive: responsive-viewer
+hints:
+  - "Semantic tokens communicate intent (surface, text, accent)."
+  - "Avoid mixing random color scales in the same component."
+challenge: |
+  Refactor one UI section to semantic colors:
+  - background surfaces
+  - primary text and muted text
+  - interactive accent states
+
+  Remove fixed literal colors where possible.
+solution: |
+  Replace raw color utilities with semantic token classes used by the design system.
+  This makes theme switching and consistency easier.
+nextLesson: dark-mode-with-next-themes
+quiz:
+  - question: "Why prefer semantic color tokens?"
+    options:
+      - "They are always shorter"
+      - "They encode design intent and adapt across themes"
+      - "They remove need for spacing"
+      - "They improve DNS speed"
+    correct: 1
+    explanation: "Semantic tokens preserve meaning when theme palettes change."
+  - question: "A good color system primarily improves:"
+    options:
+      - "Only animation"
+      - "Consistency, maintainability, and theming"
+      - "HTTP status handling"
+      - "Database writes"
+    correct: 1
+    explanation: "Theme systems are design-architecture tools, not isolated cosmetics."
+---
+
+## Introduction
+
+Color is a system decision, not a per-component guess.
+
+## Theory
+
+Build with semantic roles: background, foreground, muted, accent, border. Apply roles consistently across components.
+
+## Interactive Demo
+
+Compare a section with literal colors vs semantic tokens and observe maintainability difference.
+
+## Summary
+
+You can now style components with a theme-ready color strategy.
+
+## Next Lesson
+
+Continue to `dark-mode-with-next-themes`.

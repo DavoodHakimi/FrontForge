@@ -1,0 +1,50 @@
+---
+title: "Next.js Performance Best Practices"
+slug: nextjs-performance-best-practices
+phase: 8
+phaseTitle: "Advanced Next.js"
+order: 12
+duration: "22 min"
+difficulty: intermediate
+objectives:
+  - "Apply practical Next.js performance techniques"
+  - "Reduce client JS and unnecessary work"
+  - "Measure improvements with reliable signals"
+interactive: react-render
+hints:
+  - "Prefer architecture-level wins before micro-optimizations."
+  - "Track metrics before and after changes."
+challenge: |
+  Perform one performance pass on a route and document:
+  - bottleneck
+  - fix
+  - observed improvement
+solution: |
+  Common wins include reducing client boundaries, improving cache policy, and using progressive loading patterns.
+nextLesson: phase-project
+quiz:
+  - question: "A high-impact Next.js optimization often starts with:"
+    options: ["Adding memo everywhere", "Reducing unnecessary client-side runtime work", "Disabling Suspense", "Removing metadata"]
+    correct: 1
+    explanation: "Architecture-level reduction in client work usually gives strong gains."
+---
+
+## Introduction
+
+Performance is a system property, not one isolated trick.
+
+## Theory
+
+Optimize with evidence and prioritize broad-impact architectural improvements.
+
+## Interactive Demo
+
+Profile one route before and after a targeted optimization and compare key metrics.
+
+## Summary
+
+You can now apply practical performance improvements in modern Next.js apps.
+
+## Next Lesson
+
+Continue to `phase-project`.

@@ -1,0 +1,49 @@
+---
+title: "Designing Component APIs"
+slug: designing-component-apis
+phase: 6
+phaseTitle: "Real Components"
+order: 1
+duration: "20 min"
+difficulty: intermediate
+objectives:
+  - "Design clear, minimal component props"
+  - "Separate required vs optional API surface"
+  - "Avoid over-configured component interfaces"
+interactive: react-render
+hints:
+  - "Start with one core responsibility per component."
+  - "Expose only props users actually need."
+challenge: |
+  Design a `CourseSidebar` API with props for items, active item, and callbacks.
+  Document required and optional props.
+solution: |
+  A strong API keeps core inputs explicit and optional behavior additive.
+  Example optional props: collapsed state, custom footer slot.
+nextLesson: building-a-sidebar
+quiz:
+  - question: "A strong component API is usually:"
+    options: ["Maximally configurable", "Minimal and intention-revealing", "Tightly coupled to one page", "Hidden behind globals"]
+    correct: 1
+    explanation: "Simple explicit APIs are easier to use and maintain."
+---
+
+## Introduction
+
+Component API design determines long-term usability and maintainability.
+
+## Theory
+
+Start from usage scenarios, then define a small stable contract.
+
+## Interactive Demo
+
+Draft one component API, then attempt two real usages to test whether the API is too narrow or too broad.
+
+## Summary
+
+You can now design component interfaces with clear intent.
+
+## Next Lesson
+
+Continue to `building-a-sidebar`.

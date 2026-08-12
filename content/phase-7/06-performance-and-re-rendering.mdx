@@ -1,0 +1,48 @@
+---
+title: "Performance and Re-rendering"
+slug: performance-and-re-rendering
+phase: 7
+phaseTitle: "Advanced React"
+order: 6
+duration: "24 min"
+difficulty: intermediate
+objectives:
+  - "Identify unnecessary re-renders"
+  - "Measure before optimizing"
+  - "Apply practical performance fixes"
+interactive: react-render
+hints:
+  - "Profile first, optimize second."
+  - "Not every re-render is a bug."
+challenge: |
+  Profile a component tree and identify one avoidable re-render path.
+  Apply a fix and compare behavior.
+solution: |
+  Use render profiling tools and reduce unstable props/state ownership issues before applying memoization.
+nextLesson: usememo-and-usecallback
+quiz:
+  - question: "Good React optimization workflow starts with:"
+    options: ["Adding memo everywhere", "Measuring actual bottlenecks", "Disabling updates", "Rewriting app"]
+    correct: 1
+    explanation: "Measure first to avoid pointless complexity."
+---
+
+## Introduction
+
+Performance tuning should be evidence-driven, not based on assumptions.
+
+## Theory
+
+Focus on expensive paths and unstable identities, not normal harmless re-renders.
+
+## Interactive Demo
+
+Profile one interaction and inspect which components re-render and why.
+
+## Summary
+
+You can now reason about React performance more systematically.
+
+## Next Lesson
+
+Continue to `usememo-and-usecallback`.

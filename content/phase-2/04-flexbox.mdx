@@ -1,0 +1,69 @@
+---
+title: "Flexbox"
+slug: flexbox
+phase: 2
+phaseTitle: "Tailwind & Layout"
+order: 4
+duration: "22 min"
+difficulty: beginner
+objectives:
+  - "Use flex direction, alignment, and distribution"
+  - "Build one-dimensional layout systems"
+  - "Handle overflow and shrink behavior"
+interactive: flexbox-playground
+hints:
+  - "Main axis depends on direction."
+  - "Use `min-w-0` in shrinking flex children with long content."
+challenge: |
+  Build an app shell header:
+  - left: logo
+  - center: search input
+  - right: actions
+
+  Keep it usable at mobile and desktop widths.
+solution: |
+  Use flex container with aligned center items and responsive wrapping rules.
+  Add `min-w-0` to center section so long content does not force overflow.
+nextLesson: css-grid
+quiz:
+  - question: "Flexbox is strongest for what type of layout?"
+    options:
+      - "Two-dimensional track design"
+      - "One-dimensional row/column alignment"
+      - "Metadata generation"
+      - "Event loop modeling"
+    correct: 1
+    explanation: "Flexbox excels at single-axis arrangement."
+  - question: "Which utility often fixes overflowing text in flex items?"
+    options:
+      - "font-bold"
+      - "min-w-0"
+      - "uppercase"
+      - "tracking-wide"
+    correct: 1
+    explanation: "`min-w-0` allows flex children to shrink within container constraints."
+---
+
+## Introduction
+
+Flexbox is the default tool for navbars, rows, toolbars, and shell alignment.
+
+## Theory
+
+Core controls:
+
+- axis direction (`flex-row`, `flex-col`)
+- alignment (`items-*`, `justify-*`)
+- growth/shrink (`flex-1`, `shrink-0`)
+
+## Interactive Demo
+
+Use flexbox playground to test axis changes and alignment combinations.
+
+## Summary
+
+You can now build stable one-axis layout structures with Flexbox.
+
+## Next Lesson
+
+Continue to `css-grid`.

@@ -1,0 +1,76 @@
+---
+title: "App Router"
+slug: app-router
+phase: 1
+phaseTitle: "Next.js Fundamentals"
+order: 4
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Understand App Router conventions"
+  - "Map URL segments to folders and files"
+  - "Use route groups without changing URL paths"
+interactive: routing-visualizer
+hints:
+  - "`page.tsx` defines route UI; `layout.tsx` defines wrappers."
+  - "Folders in parentheses are route groups and are not URL segments."
+challenge: |
+  Trace `/course/phase-1/app-router` into an App Router file path pattern.
+  Identify:
+  1. Which segments are static vs dynamic
+  2. Which files can wrap this page
+solution: |
+  Example pattern:
+  - `app/(main)/course/[phaseSlug]/[lessonSlug]/page.tsx`
+
+  Segment types:
+  - `course` static
+  - `[phaseSlug]` dynamic
+  - `[lessonSlug]` dynamic
+
+  Wrappers can include root layout and group layout.
+nextLesson: pages-and-routing
+quiz:
+  - question: "Which file is required for a route segment UI?"
+    options:
+      - "layout.tsx"
+      - "page.tsx"
+      - "route.ts"
+      - "template.tsx"
+    correct: 1
+    explanation: "A route segment is rendered through `page.tsx`."
+  - question: "What do route groups `(name)` do?"
+    options:
+      - "Add URL segments"
+      - "Organize routes without URL changes"
+      - "Force static rendering"
+      - "Disable layouts"
+    correct: 1
+    explanation: "Route groups are structural only."
+---
+
+## Introduction
+
+App Router is the core execution model for this project. Understanding it unlocks routing, layouts, and rendering decisions.
+
+## Theory
+
+Key conventions:
+
+- folder = route segment
+- `page.tsx` = segment UI
+- `layout.tsx` = persistent wrapper
+- `[param]` = dynamic segment
+- `(group)` = organizational group
+
+## Interactive Demo
+
+Use routing visualizer with two examples: static `/course` and dynamic `/course/phase-1/project-structure`.
+
+## Summary
+
+You now understand the App Router rules used by FrontForge.
+
+## Next Lesson
+
+Continue to `pages-and-routing`.

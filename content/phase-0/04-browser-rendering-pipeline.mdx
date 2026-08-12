@@ -1,0 +1,72 @@
+---
+title: "Browser Rendering Pipeline"
+slug: browser-rendering-pipeline
+phase: 0
+phaseTitle: "Browser Fundamentals"
+order: 4
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Understand stages from bytes to pixels"
+  - "Know why CSS and script ordering matters"
+  - "Build performance intuition around rendering stages"
+interactive: box-model
+hints:
+  - "The browser does not paint raw HTML bytes directly."
+  - "DOM + CSSOM are prerequisites for render tree construction."
+challenge: |
+  Explain this sequence in your own words:
+  HTML -> DOM, CSS -> CSSOM, DOM+CSSOM -> Render Tree -> Layout -> Paint -> Composite
+
+  Then give one bug example caused by stage-order misunderstanding.
+solution: |
+  Example bug: script in head reads DOM node before parser reaches that element, returning null.
+
+  Insight: rendering is staged. Wrong assumptions about stage timing create correctness and performance bugs.
+nextLesson: html-parser
+quiz:
+  - question: "Which two structures are merged to build the render tree?"
+    options:
+      - "DOM and CSSOM"
+      - "DNS and TCP"
+      - "JS heap and stack"
+      - "Cookies and LocalStorage"
+    correct: 0
+    explanation: "Render tree combines DOM nodes with computed styles from CSSOM."
+  - question: "Which stage computes element geometry?"
+    options:
+      - "Paint"
+      - "Composite"
+      - "Layout"
+      - "Parse"
+    correct: 2
+    explanation: "Layout determines position and size of rendered elements."
+---
+
+## Introduction
+
+Rendering pipeline knowledge is the foundation for frontend performance and UI correctness.
+
+## Theory
+
+Pipeline stages:
+
+- parse HTML/CSS
+- build internal trees
+- compute geometry
+- draw pixels
+- composite layers
+
+Costs differ by stage. Not all UI changes have equal runtime impact.
+
+## Interactive Demo
+
+Record a reload in Performance panel and identify parse/layout/paint sections.
+
+## Summary
+
+You now understand the browser's rendering stages and why ordering matters.
+
+## Next Lesson
+
+Continue to `html-parser`.

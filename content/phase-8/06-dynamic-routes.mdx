@@ -1,0 +1,47 @@
+---
+title: "Dynamic Routes"
+slug: dynamic-routes
+phase: 8
+phaseTitle: "Advanced Next.js"
+order: 6
+duration: "20 min"
+difficulty: intermediate
+objectives:
+  - "Use dynamic segments for content-driven pages"
+  - "Handle param validation and fallback paths"
+  - "Connect route params to typed data lookups"
+interactive: routing-visualizer
+hints:
+  - "Dynamic segments should map to validated domain IDs/slugs."
+  - "Treat invalid params as first-class cases."
+challenge: |
+  Build a dynamic lesson route and add validation for unsupported phase/lesson combinations.
+solution: |
+  Read params in route component, validate against content source, and return not-found where needed.
+nextLesson: route-groups-and-parallel-routes
+quiz:
+  - question: "Dynamic route segments are declared with:"
+    options: ["{slug}", "[slug]", ":slug", "$slug"]
+    correct: 1
+    explanation: "App Router uses bracket syntax for dynamic segments."
+---
+
+## Introduction
+
+Dynamic routing is essential for content-driven applications.
+
+## Theory
+
+Use validated param flows to keep dynamic pages predictable and safe.
+
+## Interactive Demo
+
+Test valid and invalid params and confirm behavior matches routing design.
+
+## Summary
+
+You can now implement reliable dynamic route handling.
+
+## Next Lesson
+
+Continue to `route-groups-and-parallel-routes`.

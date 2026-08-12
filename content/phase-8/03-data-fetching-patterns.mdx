@@ -1,0 +1,48 @@
+---
+title: "Data Fetching Patterns"
+slug: data-fetching-patterns
+phase: 8
+phaseTitle: "Advanced Next.js"
+order: 3
+duration: "24 min"
+difficulty: intermediate
+objectives:
+  - "Use server-first data fetching patterns"
+  - "Choose between static, dynamic, and incremental strategies"
+  - "Structure data loading close to route boundaries"
+interactive: routing-visualizer
+hints:
+  - "Start with server component data access in route/page layers."
+  - "Choose strategy based on freshness and cost requirements."
+challenge: |
+  Compare two routes and decide which should be static, dynamic, or revalidated.
+  Explain trade-offs.
+solution: |
+  Static for rarely changing content, dynamic for user-specific or highly fresh data, revalidation for balanced freshness/cost.
+nextLesson: loading-ui-and-suspense
+quiz:
+  - question: "A strong default for App Router data loading is:"
+    options: ["Client fetch everywhere", "Server component fetching near route boundaries", "Global singleton fetch only", "No caching"]
+    correct: 1
+    explanation: "Server-first loading aligns with App Router architecture and performance goals."
+---
+
+## Introduction
+
+Data fetching strategy directly impacts latency, scalability, and UX.
+
+## Theory
+
+Pick loading mode by data freshness, personalization, and compute cost.
+
+## Interactive Demo
+
+Map one route to loading mode and validate expected behavior under content changes.
+
+## Summary
+
+You can now select suitable data loading patterns in modern Next.js.
+
+## Next Lesson
+
+Continue to `loading-ui-and-suspense`.

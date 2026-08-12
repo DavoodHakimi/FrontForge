@@ -1,0 +1,48 @@
+---
+title: "Unions and Narrowing"
+slug: unions-and-narrowing
+phase: 3
+phaseTitle: "TypeScript"
+order: 7
+duration: "22 min"
+difficulty: intermediate
+objectives:
+  - "Model flexible values with unions"
+  - "Use narrowing with guards and discriminants"
+  - "Avoid unsafe assertions"
+interactive: react-render
+hints:
+  - "Narrow before property access on union values."
+  - "Discriminated unions scale well for UI states."
+challenge: |
+  Model quiz result states: loading, success, error.
+  Render different UI per state with safe narrowing.
+solution: |
+  Use a discriminant field such as `status` and switch on it to narrow each branch safely.
+nextLesson: generics
+quiz:
+  - question: "What enables safe access on union-specific fields?"
+    options: ["Type narrowing", "Any casting", "Enum only", "String interpolation"]
+    correct: 0
+    explanation: "Narrowing confirms which union member is active."
+---
+
+## Introduction
+
+Unions let you model real UI state transitions without losing safety.
+
+## Theory
+
+Narrowing bridges flexible types and precise branch logic.
+
+## Interactive Demo
+
+Implement a `status` union and remove all unsafe casts.
+
+## Summary
+
+You can now represent and handle variant states safely.
+
+## Next Lesson
+
+Continue to `generics`.

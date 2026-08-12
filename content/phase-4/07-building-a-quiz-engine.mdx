@@ -1,0 +1,50 @@
+---
+title: "Building a Quiz Engine"
+slug: building-a-quiz-engine
+phase: 4
+phaseTitle: "JavaScript by Features"
+order: 7
+duration: "25 min"
+difficulty: intermediate
+objectives:
+  - "Model quiz questions and answers"
+  - "Track selected options and submission state"
+  - "Show correctness feedback"
+interactive: react-render
+hints:
+  - "Separate answer selection from score evaluation."
+  - "Use question IDs as stable keys."
+challenge: |
+  Build a mini quiz engine with:
+  - single-select answers per question
+  - submit action
+  - per-question correctness feedback
+solution: |
+  Store answers in a keyed object, evaluate on submit, and render result state per question.
+nextLesson: score-calculation-and-progress
+quiz:
+  - question: "Why store answers by question ID?"
+    options: ["For styling only", "Stable lookup and updates", "To avoid arrays", "To disable scoring"]
+    correct: 1
+    explanation: "ID-keyed state supports reliable updates and evaluation."
+---
+
+## Introduction
+
+A quiz engine combines state modeling, events, and scoring logic into one practical feature.
+
+## Theory
+
+Keep state shape explicit: selected answers, submission flag, and result view.
+
+## Interactive Demo
+
+Answer questions in varying order and verify state consistency before and after submit.
+
+## Summary
+
+You can now build a functional quiz interaction flow.
+
+## Next Lesson
+
+Continue to `score-calculation-and-progress`.

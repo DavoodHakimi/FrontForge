@@ -1,0 +1,77 @@
+---
+title: "Server vs Client Components (Introduction)"
+slug: server-vs-client-components-introduction
+phase: 1
+phaseTitle: "Next.js Fundamentals"
+order: 8
+duration: "22 min"
+difficulty: beginner
+objectives:
+  - "Understand runtime differences between Server and Client Components"
+  - "Know when to add `use client`"
+  - "Compose server data flow with client interactivity"
+interactive: react-render
+hints:
+  - "Default to Server Components unless browser APIs/hooks are required."
+  - "Keep Client boundaries small to reduce shipped JavaScript."
+challenge: |
+  Classify five components in this project as Server or Client and justify each decision.
+  Include at least one layout component and one interactive lesson component.
+solution: |
+  Example classification:
+  - Lesson page: Server (content loading)
+  - Sidebar: Client (pathname/state)
+  - Quiz section: Client (state and interaction)
+  - App shell wrapper: Server (composition)
+  - Static metadata block: Server
+
+  Guideline: data-fetch and static composition on server; interaction on client.
+nextLesson: creating-your-first-components
+quiz:
+  - question: "What does adding `use client` do?"
+    options:
+      - "Moves component to database layer"
+      - "Marks component to run in browser runtime"
+      - "Disables TypeScript"
+      - "Enables static export only"
+    correct: 1
+    explanation: "`use client` opt-ins a file to client-side runtime semantics."
+  - question: "Which is a good default in App Router?"
+    options:
+      - "Make everything Client Components"
+      - "Prefer Server Components, add client boundaries where needed"
+      - "Avoid components entirely"
+      - "Use only route handlers"
+    correct: 1
+    explanation: "This keeps bundles smaller and architecture cleaner."
+---
+
+## Introduction
+
+This boundary is one of the biggest conceptual shifts in modern Next.js.
+
+## Theory
+
+Server Components:
+
+- run on server
+- ideal for data reads and static composition
+
+Client Components:
+
+- run in browser
+- needed for state, effects, event handlers, browser APIs
+
+Composition rule: Server can render Client; keep boundaries intentional.
+
+## Interactive Demo
+
+Use the render visualizer and identify which updates require client runtime and which do not.
+
+## Summary
+
+You now understand where code executes and how to choose component runtime.
+
+## Next Lesson
+
+Continue to `creating-your-first-components`.

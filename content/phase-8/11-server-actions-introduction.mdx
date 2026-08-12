@@ -1,0 +1,47 @@
+---
+title: "Server Actions Introduction"
+slug: server-actions-introduction
+phase: 8
+phaseTitle: "Advanced Next.js"
+order: 11
+duration: "22 min"
+difficulty: intermediate
+objectives:
+  - "Understand the purpose of server actions"
+  - "Handle simple mutations from UI to server logic"
+  - "Compare actions with API-route-based mutations"
+interactive: react-render
+hints:
+  - "Server actions move mutation logic closer to components."
+  - "Validate and sanitize inputs on server side."
+challenge: |
+  Implement a simple server action to update a lesson preference and reflect the result in UI.
+solution: |
+  Use a server action for mutation path and return updated state for re-rendered UI feedback.
+nextLesson: nextjs-performance-best-practices
+quiz:
+  - question: "Server actions are mainly useful for:"
+    options: ["CSS themes", "Server-side mutations triggered by UI", "Route grouping", "Client-only validation"]
+    correct: 1
+    explanation: "They provide a direct server mutation path from component interactions."
+---
+
+## Introduction
+
+Server actions simplify many mutation flows in App Router applications.
+
+## Theory
+
+They can reduce boilerplate while preserving server-side control and validation.
+
+## Interactive Demo
+
+Trigger one action from UI and verify returned state changes and error handling.
+
+## Summary
+
+You now understand the core idea and first use cases for server actions.
+
+## Next Lesson
+
+Continue to `nextjs-performance-best-practices`.

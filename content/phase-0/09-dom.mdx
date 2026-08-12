@@ -1,0 +1,72 @@
+---
+title: "DOM"
+slug: dom
+phase: 0
+phaseTitle: "Browser Fundamentals"
+order: 9
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Manipulate DOM nodes with JavaScript"
+  - "Understand selection, creation, and update operations"
+  - "Connect DOM events to user interactions"
+interactive: dom-viewer
+hints:
+  - "Use querySelector/getElementById for precise selection."
+  - "Create nodes, then append them into existing containers."
+challenge: |
+  Build a button via JavaScript and append it to the page.
+  On click, toggle the text between "Start" and "Stop".
+
+  Then log the clicked element from the event object.
+solution: |
+  Use `document.createElement`, `appendChild`, and `addEventListener`.
+  Update `textContent` inside the click handler.
+
+  This demonstrates read/write/event flow against the DOM tree.
+nextLesson: javascript-runtime
+quiz:
+  - question: "Which method creates a new DOM element node?"
+    options:
+      - "querySelector"
+      - "createElement"
+      - "getAttribute"
+      - "setTimeout"
+    correct: 1
+    explanation: "`createElement` creates a node that can later be inserted."
+  - question: "What links user actions to JavaScript callbacks?"
+    options:
+      - "DNS"
+      - "Event listeners"
+      - "Render tree"
+      - "Cache headers"
+    correct: 1
+    explanation: "Event listeners attach behavior to interaction events."
+---
+
+## Introduction
+
+The DOM is your direct interface to document structure and user-triggered updates.
+
+## Theory
+
+Core actions:
+
+- select nodes
+- create/append nodes
+- mutate attributes/content/styles
+- handle events
+
+Frameworks abstract this but never eliminate DOM realities.
+
+## Interactive Demo
+
+Use DOM viewer to inspect tree changes after running your script.
+
+## Summary
+
+You can now read and mutate DOM state intentionally.
+
+## Next Lesson
+
+Continue to `javascript-runtime`.

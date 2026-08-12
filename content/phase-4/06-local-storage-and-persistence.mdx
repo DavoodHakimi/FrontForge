@@ -1,0 +1,47 @@
+---
+title: "Local Storage and Persistence"
+slug: local-storage-and-persistence
+phase: 4
+phaseTitle: "JavaScript by Features"
+order: 6
+duration: "20 min"
+difficulty: beginner
+objectives:
+  - "Persist UI state with LocalStorage"
+  - "Serialize and parse structured values"
+  - "Restore state on reload"
+interactive: dom-viewer
+hints:
+  - "Store strings only; serialize objects."
+  - "Handle null when reading missing keys."
+challenge: |
+  Persist theme choice and one progress metric locally, then restore on page reload.
+solution: |
+  Write on state change and read on initialization with JSON parse guards.
+nextLesson: building-a-quiz-engine
+quiz:
+  - question: "Which API persists key-value pairs in browser by origin?"
+    options: ["sessionStorage only", "LocalStorage", "DNS cache", "Fetch cache"]
+    correct: 1
+    explanation: "LocalStorage provides persistent browser-side key-value storage."
+---
+
+## Introduction
+
+Persistence turns temporary interactions into meaningful user progress.
+
+## Theory
+
+Use explicit key naming and safe serialization for reliable restoration.
+
+## Interactive Demo
+
+Store a sample object, reload, and verify restored values in UI and DevTools.
+
+## Summary
+
+You can now persist and restore simple frontend state.
+
+## Next Lesson
+
+Continue to `building-a-quiz-engine`.

@@ -1,0 +1,47 @@
+---
+title: "Conditional Rendering"
+slug: conditional-rendering
+phase: 5
+phaseTitle: "React"
+order: 7
+duration: "18 min"
+difficulty: beginner
+objectives:
+  - "Render UI branches based on state"
+  - "Use ternaries and short-circuit rendering"
+  - "Keep conditional logic readable"
+interactive: react-render
+hints:
+  - "Complex conditions are easier to read when extracted."
+  - "Render nothing intentionally with null when appropriate."
+challenge: |
+  Show one of three UI states for a quiz: not started, in progress, completed.
+solution: |
+  Use explicit state flags and readable branching logic to render the correct section.
+nextLesson: rendering-lists-and-keys
+quiz:
+  - question: "What can a React component return to render nothing?"
+    options: ["undefined always", "null", "false only", "empty object"]
+    correct: 1
+    explanation: "Returning null intentionally renders no UI output."
+---
+
+## Introduction
+
+Conditional rendering is how dynamic UI states are presented clearly.
+
+## Theory
+
+Use straightforward branches and avoid deeply nested conditionals in JSX.
+
+## Interactive Demo
+
+Switch between state flags and confirm only intended branch appears.
+
+## Summary
+
+You can now render clean UI branches from state.
+
+## Next Lesson
+
+Continue to `rendering-lists-and-keys`.
